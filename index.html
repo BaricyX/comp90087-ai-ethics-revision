@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="COMP90087 AI Ethics bilingual revision website with inline Chinese definitions, glossary, quizzes and mock exam">
+  <title>COMP90087 · AI Ethics 中英结合复习网站｜名词解释增强版</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">AI</div>
+        <div>
+          <strong>COMP90087</strong>
+          <span>Revision Hub</span>
+        </div>
+      </div>
+      <nav class="primary-nav">
+        <button class="nav-btn active" data-view="dashboard"><span>◈</span>总览 Dashboard</button>
+        <button class="nav-btn" data-view="notes"><span>▤</span>主题讲解 Notes</button>
+        <button class="nav-btn" data-view="quiz"><span>✓</span>练习 Quiz</button>
+        <button class="nav-btn" data-view="mock"><span>◷</span>模拟考试 Mock</button>
+        <button class="nav-btn" data-view="flashcards"><span>▣</span>闪卡 Flashcards</button>
+        <button class="nav-btn" data-view="wrongbook"><span>!</span>错题本</button>
+      </nav>
+      <div class="sidebar-section">
+        <div class="sidebar-label">课程主题</div>
+        <div id="topicNav" class="topic-nav"></div>
+      </div>
+      <div class="sidebar-footer">
+        <button id="themeToggle" class="ghost-btn">☾ 深色模式</button>
+        <button id="resetProgress" class="ghost-btn danger">重置进度</button>
+      </div>
+    </aside>
+
+    <div class="page-shell">
+      <header class="topbar">
+        <button id="menuToggle" class="icon-btn mobile-only" aria-label="Open menu">☰</button>
+        <div class="search-wrap">
+          <span>⌕</span>
+          <input id="globalSearch" type="search" placeholder="搜索概念、案例、理论或关键词…">
+          <kbd>Ctrl K</kbd>
+        </div>
+        <div class="top-actions">
+          <button id="quickReviewBtn" class="pill-btn">⚡ 10 分钟速记</button>
+          <div class="progress-ring" id="progressRing" title="Overall progress">
+            <span id="progressPercent">0%</span>
+          </div>
+        </div>
+      </header>
+
+      <main id="mainContent">
+        <section id="dashboardView" class="view active"></section>
+        <section id="notesView" class="view"></section>
+        <section id="quizView" class="view"></section>
+        <section id="mockView" class="view"></section>
+        <section id="flashcardsView" class="view"></section>
+        <section id="wrongbookView" class="view"></section>
+        <section id="searchView" class="view"></section>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

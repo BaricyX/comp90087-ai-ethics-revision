@@ -1,0 +1,4010 @@
+COMP90087 AI ETHICS — FINAL INTEGRATED EXAM REVISION NOTES
+最终综合版：整合 Weeks 1–10 全部 PPT、课堂 transcripts、Week 11 guest lectures、Week 12 GenAI lecture 与 sample questions
+适用题型：MCQ、Select all that apply、约 40-word short answer、3-mark scenario question
+整理原则：只保留可考试概念、理论、案例、对比、答题逻辑与 mitigation
+
+======================================================================
+0. 考试形式与答题原则
+======================================================================
+
+考试由 Multiple-choice questions 和 Short-answer questions 构成，是 hurdle assessment。
+复习时不要只背定义，要掌握“概念 → 场景识别 → 理由 → mitigation”。
+
+1. 单选题
+- 找到该理论或概念的“唯一核心”。
+- Accuracy 不等于 explainability。
+- Open source 不等于 explainability。
+- Legal 不等于 ethical。
+- Equality 不等于 equity。
+- Trust 不等于 trustworthiness。
+
+2. 多选题
+- 看到 “select one or more” 或 “select all that apply”，逐个选项独立判断。
+- 正确答案可能是 1 个、2 个、3 个或全部。
+- 不要因为已经找到一个明显答案就停止检查。
+
+3. 3-mark 短答
+通常写三个明确得分点：
+- Definition 定义
+- Ethical problem / significance 为什么有伦理问题
+- Example / mitigation 例子或解决方法
+
+推荐结构：
+“X occurs when... [定义]. It is ethically problematic because... [伤害/原则]. For example / A safeguard is... [例子或方案].”
+
+4. 场景分析通用顺序
+- Stakeholders：谁受影响
+- Benefits and harms：短期、长期、直接、间接
+- Ethical principle：privacy / fairness / autonomy / dignity / safety / contestability / accountability
+- Moral theory：Utilitarianism / Deontology / Virtue Ethics / Care Ethics
+- System mechanism：data bias / opacity / automation / scale / feedback loop
+- Safeguard：human oversight / audit / explanation / appeal / monitoring / governance
+
+
+0.1 120-minute exam execution plan
+
+Recommended timing:
+- First 5 minutes: scan all questions and identify Select-all questions.
+- MCQ: answer high-confidence definitions first, then return to scenario questions.
+- Short answer: allocate marks visibly. For 3 marks, write three separable claims.
+- Final 10 minutes: check every multi-select question and whether each short answer contains a definition, significance and example/mitigation.
+
+High-scoring short answer characteristics:
+- Uses the exact course term.
+- States why the issue is ethically significant, rather than only describing technology.
+- Links the scenario to one principle or theory.
+- Gives a concrete example or safeguard.
+- Avoids unsupported absolute claims such as “AI is always unfair” or “humans must always decide”.
+
+Low-scoring patterns:
+- Repeating the scenario without naming the concept.
+- Saying only “there may be bias/privacy issues”.
+- Treating accuracy as proof of fairness or explainability.
+- Naming a theory without applying its criterion.
+- Listing many principles without explaining any conflict.
+- Giving a legal answer when the question asks for an ethical one.
+
+0.2 Five-layer scenario method
+
+Layer 1 — System:
+What does the system collect, predict, generate, rank or automate?
+
+Layer 2 — Stakeholders:
+Who designs, deploys, governs, uses, benefits, bears risk, or cannot opt out?
+
+Layer 3 — Mechanism:
+Datafication, biased data, proxy variables, automation, scale, opacity, feedback loop, platform power or design friction?
+
+Layer 4 — Ethical evaluation:
+Which principles or moral theories explain why the impact is right or wrong?
+
+Layer 5 — Governance:
+What concrete intervention reduces the risk: audit, consent, explanation, appeal, pilot, monitoring, accessibility testing, data minimisation, human authority or compensation?
+
+0.3 Course facts that prevent common MCQ mistakes
+
+- Ethical principles are not an automatic decision algorithm. Principles can conflict and require judgement.
+- A model can be accurate overall while systematically harming a subgroup.
+- Transparency can exist without understanding; open code can remain opaque through technical illiteracy.
+- Explainability is audience- and purpose-relative.
+- Human oversight is not meaningful when humans lack time, expertise or authority to reject the output.
+- Removing race or gender does not remove discrimination when proxy variables remain.
+- Equal allocation can be inequitable when needs and barriers differ.
+- Trust is an attitude; trustworthiness is a property that warrants trust.
+- Accountability includes prevention, answerability, correction and redress, not only blame.
+- Ethics can criticise law, policy, culture and majority opinion.
+
+======================================================================
+1. 整门课知识地图
+======================================================================
+
+Week 1  History of AI
+→ history of computing: Antikythera, Pascaline, Jacquard loom, Analytical Engine, ENIAC, CSIRAC
+→ symbolic AI, Shakey, A*, neural networks, expert systems, machine learning and deep learning
+→ AI summers, AI winters, hype cycles and Moravec’s paradox
+→ multimodal and agentic AI
+→ representation, exclusion and diversity in AI development
+
+Week 2  Introduction to AI Ethics and Principles
+→ stakeholders / interest-holders
+→ intended and unintended harms and benefits
+→ human rights, hard regulation and soft principles
+→ ten course AI ethics principles and four-principle Principlism
+→ ethics vs law, policy, etiquette and checklists
+→ relativism, objectivity, normative/descriptive distinction
+→ metaethics, normative ethics and applied ethics
+
+Week 3  Utilitarianism
+→ consequentialism and Principle of Utility
+→ impartiality and aggregation
+→ Bentham’s quantitative hedonism
+→ Mill’s higher/lower pleasures
+→ preference utilitarianism
+→ animals, possible AI sentience, magnitude and probability
+→ strengths, forecasting problem, justice and distribution objections
+
+Week 4  Deontology
+→ duties, rules and inherent rightness
+→ W. D. Ross’s seven prima facie duties
+→ Kant’s good will and categorical imperative
+→ Formula of Universal Law
+→ perfect and imperfect duties
+→ Formula of Humanity, dignity, autonomy and consent
+→ strengths, rigidity and conflicting-duty problems
+
+Week 5  Virtue Ethics and Care Ethics
+→ character, dispositions, emotion and habituation
+→ eudaimonia and virtuous-agent criterion
+→ doctrine of the Golden Mean
+→ phronesis / practical wisdom
+→ Shannon Vallor’s technomoral virtues and technosocial opacity
+→ care, vulnerability, relationships and dependency
+
+Week 6  AI Ethics and Creative Economies
+→ authorship, attribution and intellectual property
+→ labour displacement and unequal economic effects
+→ authenticity, voice cloning and cultural integrity
+→ consent, platform power and institutional control
+→ applying Utilitarianism, Deontology and Virtue Ethics
+
+Week 7  Mechanisms of Harm and Accountability
+→ datafication, automation, scalability and transformative effects
+→ feedback loops, deskilling and externalised costs
+→ inscrutability / opacity
+→ accountability definitions and accountability gaps
+→ Nissenbaum’s four barriers and mitigation
+
+Week 8  Transparency, Explainability and Trust
+→ three sources of opacity
+→ functional, structural and implementation transparency
+→ transparency vs accuracy and procedural fairness
+→ trust, trustworthiness, vulnerability and problem of induction
+→ warranted / unwarranted trust and calibrated trust
+→ contrastive explanation and major xAI approaches
+
+Week 9  Accessibility, Equity and Algorithmic Bias
+→ accessibility, universal usability and accessibility law
+→ equality vs equity
+→ multiple incompatible definitions of fairness
+→ data-driven, algorithmic and prejudice bias
+→ NLP / hiring pipeline gender bias
+→ digital divide, planned obsolescence and Right to Repair
+→ Rawls’s veil of ignorance and human-in-the-loop auditing
+
+Week 10 Data Governance
+→ organisational decision rights, oversight and accountability
+→ GDPR, consent, user rights and Australian privacy principles
+→ data asymmetry, tracking pixels and browser fingerprinting
+→ microtargeting, filter bubbles and design friction
+→ LLM training data, deletion and machine unlearning
+→ digital legacy, platform shutdown and access to deceased users’ data
+→ facial recognition: safety–privacy proportionality
+
+Week 11 Contemporary Issues
+→ healthcare AI governance and the AI Governance Cascade
+→ responsibility vs accountability and shadow users
+→ efficacy vs effectiveness and automation bias
+→ ethical software engineering, human control and metacognitive laziness
+→ sustainability, lifecycle costs, energy, water, devices and e-waste
+
+Week 12 Generative AI
+→ privacy and sensitive-data disclosure
+→ hallucination, sycophancy and overgeneralisation
+→ anchoring and cognitive influence
+→ critical-thinking erosion and domain-knowledge paradox
+→ educational and workplace incentive effects
+→ productivity ratchet, simulated empathy and social connection
+→ culture, encoded values and appropriate human oversight
+
+======================================================================
+2. WEEK 1 — HISTORY OF AI
+======================================================================
+
+
+2.0 Computing history before modern AI
+
+High-priority sequence:
+- Antikythera mechanism, around 87 BCE: earliest known calculating device; not programmable.
+- Pascaline, 1642: arithmetic machine; not programmable.
+- Jacquard loom, 1805: punch-card programmable weaving; not a general-purpose computer.
+- Charles Babbage’s Analytical Engine, 1837: proposed general-purpose programmable computer with memory.
+- Ada Lovelace wrote an algorithm for the Analytical Engine and anticipated non-numerical uses such as composing music.
+- ENIAC, 1945: first programmable general-purpose digital computer in the lecture’s timeline.
+- CSIRAC, 1951: first computer in Australia, fourth in the world, and an early computer to play music.
+
+Why this history matters ethically:
+- Current AI did not appear suddenly. Its values and limitations inherit earlier choices about calculation, representation and automation.
+- “Programmable” and “intelligent” are different concepts.
+- Hype repeatedly treats new capabilities as more general than they really are.
+
+2.0.1 Definitions of current AI forms
+
+Multimodal AI:
+A system that processes or generates more than one modality, such as text, image, video and audio.
+
+Agentic AI:
+A system receives a goal and performs a sequence of actions to pursue it, potentially using tools and making intermediate decisions.
+
+Ethical significance of agentic systems:
+Greater autonomy can increase efficiency, but it also increases the importance of permissions, monitoring, reversibility, accountability and human control.
+
+2.0.2 Eras of AI development
+
+Symbolic / Good Old-Fashioned AI:
+- Knowledge and rules are explicitly represented.
+- Reasoning follows human-specified symbols and rules.
+- Advantages: more inspectable and logical.
+- Limits: knowledge must be manually encoded; exceptions are difficult; systems can be brittle.
+
+Shakey:
+- Perceived its environment, planned paths and navigated.
+- Associated with development of the A* search algorithm.
+- Demonstrated early embodied AI but moved extremely slowly.
+
+Moravec’s paradox:
+Tasks humans regard as intellectually difficult, such as chess, may be easier for computers than perception, movement and common-sense interaction that young children perform naturally.
+
+Knowledge-based / expert systems:
+- Explicit knowledge base plus an inference system.
+- MYCIN could outperform some doctors in narrow tasks, but errors and lack of trust limited adoption.
+- Maintenance problem: new knowledge and every relevant exception must be added.
+
+Statistical machine learning:
+- Learns patterns from data rather than relying only on hand-written rules.
+- More scalable than expert systems, but inherits data quality, representation and bias problems.
+
+Deep learning:
+- Neural-network revival enabled by large datasets, computing power and backpropagation.
+- The 2012 computer-vision breakthrough demonstrated strong performance on unstructured data.
+- Later developments include AlphaGo, AlphaFold, Transformer-based models and generative AI.
+
+2.0.3 AI summers, winters and hype
+
+AI summer:
+A period of optimism, investment and rapid development.
+
+AI winter:
+A period of reduced funding, interest and progress after inflated expectations are not met.
+
+Typical sequence:
+Technical advance
+→ exaggerated promise
+→ investment and adoption
+→ unmet general claims
+→ disappointment and withdrawal
+
+Exam insight:
+The historical lesson is not “AI always fails.” It is that capabilities should be evaluated against evidence, scope and uncertainty rather than industry rhetoric.
+
+2.0.4 History and representation
+
+Representation has two meanings:
+- Who is represented among AI researchers, engineers and decision-makers.
+- Who and what are represented in datasets and system categories.
+
+Ethical effects of exclusion:
+- important needs remain invisible
+- design assumptions are treated as universal
+- harms to marginalised groups are detected late
+- historical contributions are erased
+- data and benchmarks reflect dominant groups
+
+Key lecture examples:
+- Alan Turing’s persecution shows that scientific institutions exist within discriminatory societies.
+- Women’s work in computing was often dismissed or made less visible.
+- Fei-Fei Li’s ImageNet work helped propel computer vision.
+- Timnit Gebru raised concerns about facial-recognition bias and the environmental cost of machine learning.
+- Diverse teams can improve questioning, error detection and anticipation of disparate impact.
+
+2.0.5 Week 1 exam triggers
+
+“Reduced investment after exaggerated expectations”
+→ AI winter.
+
+“Rules manually encoded and brittle”
+→ symbolic AI / expert-system limitation.
+
+“Easy for computers to do chess but difficult to perceive and navigate”
+→ Moravec’s paradox.
+
+“Goal followed by a sequence of actions”
+→ agentic AI.
+
+“Different backgrounds help challenge shared assumptions”
+→ diversity as an epistemic and safety benefit.
+
+2.1 Key milestones
+
+- 1950: Alan Turing proposed the imitation game, later known as the Turing Test.
+- 1956: Dartmouth workshop helped establish “Artificial Intelligence” as a field.
+- 1956–1974: early “golden age” or AI summer.
+- Early systems included symbolic reasoning, search, perceptrons, Shakey and A*.
+- 1974–1980: first AI winter.
+- 1980s: knowledge-based systems and expert systems, such as MYCIN.
+- 1987–1993: second AI winter.
+- Later revival was driven by more data, greater computing power and machine learning.
+- 2012: deep learning achieved a major breakthrough in computer vision.
+- 2016: AlphaGo defeated Lee Sedol.
+- 2017: Transformer architecture.
+- 2022: ChatGPT accelerated public adoption of generative AI.
+
+2.2 AI winter
+
+Definition:
+An AI winter is a period of drastically reduced funding, interest and progress in AI research.
+
+Typical cycle:
+Hype and unrealistic promises
+→ technology fails to meet expectations
+→ public and funder disappointment
+→ reduced investment
+→ AI winter
+
+Sample answer:
+“The term AI winter refers to a period of drastically reduced funding, interest, and progress in AI research.”
+Correct option: B.
+
+2.3 Hype and Amara’s Law
+
+Core idea:
+“We tend to overestimate the effect of a technology in the short run and underestimate it in the long run.”
+
+Ethical significance:
+- Hype can encourage premature deployment.
+- Fear of missing out can weaken safety review.
+- Exaggerated promises can mislead governments and users.
+- Disappointment can produce indiscriminate rejection of useful systems.
+
+2.4 Representation and diversity
+
+AI history is also a history of who was recognised and who was excluded.
+A lack of diversity in teams can cause:
+- unnoticed assumptions
+- poorer identification of affected groups
+- biased datasets and design decisions
+- reduced accessibility and safety
+
+Important figure:
+Timnit Gebru highlighted racial disparities in facial recognition and environmental concerns associated with large models.
+
+Exam link:
+Diversity is not merely symbolic representation. Different backgrounds can help teams challenge assumptions and identify harms before deployment.
+
+======================================================================
+3. WEEK 2 — INTRODUCTION TO AI ETHICS
+======================================================================
+
+
+3.0 Three regulatory layers
+
+International human rights:
+Provide broad protections such as life, liberty, security, non-discrimination, freedom of thought, presumption of innocence and the right to work.
+
+Hard regulation:
+Binding legal requirements. The EU AI risk-based model in the lecture distinguishes:
+- Unacceptable risk: prohibited uses, such as social scoring, manipulative AI and some biometric uses.
+- High risk: strict compliance for medicine, policing, hiring, welfare and loans.
+- Limited risk: transparency obligations for systems such as chatbots.
+- Minimal risk: largely unregulated uses such as some game, music and film systems.
+
+Soft governance:
+Codes, principles and guidelines issued by companies, governments, intergovernmental bodies, professional associations and researchers.
+
+Strengths of soft governance:
+- faster and more adaptable than legislation
+- can guide professionals before law catches up
+- supports shared vocabulary
+
+Weaknesses:
+- voluntary compliance
+- vague wording
+- no enforcement or remedy
+- organisations can change or remove principles
+- ethics washing
+
+3.0.1 Ten AI ethics principles used in the course
+
+1. Safety
+Avoid physical or psychological harm and death.
+
+2. Privacy
+Protect personal information, confidentiality, data security, anonymity and non-identification.
+
+3. Transparency
+Disclose when AI is used, what may happen and the basis of decisions.
+
+4. Trustworthiness
+The system warrants trust because it avoids harm, promotes good and performs as claimed.
+
+5. Dignity
+Treat people as valuable beings; avoid demeaning, infantilising, patronising or degrading treatment.
+
+6. Contestability
+Provide meaningful ways to challenge AI use or outcomes, especially in high-stakes settings.
+
+7. Inclusiveness
+Do not exclude people from benefits or decision-making because of race, sex, sexuality, disability, age, class or other status; includes accessibility.
+
+8. Accountability
+Decision-makers take responsibility and provide mechanisms for correction, redress and compensation.
+
+9. Solidarity
+People and institutions act collectively to oppose injustice and improve the chance of change.
+
+10. Sustainability
+Meet present needs without compromising future generations; includes environmental, social and economic dimensions.
+
+Important distinction:
+The course’s ten-principle list is broader than the Australian Government’s eight AI Ethics Principles. Learn the labels used in the wording of the question.
+
+3.0.2 Principlism
+
+Principlism comes from medical ethics and uses four broad principles:
+1. Non-maleficence — do not cause harm, or minimise unavoidable harm.
+2. Beneficence — promote stakeholder wellbeing.
+3. Respect for autonomy — inform people, seek consent and avoid coercion, manipulation and deception.
+4. Justice — give stakeholders what they are owed.
+
+Three forms of justice:
+- Distributive justice: fair allocation of benefits and burdens.
+- Procedural justice: fair decision procedures.
+- Reparative justice: remedy or compensation after harm.
+
+How to apply Principlism:
+1. Identify which principles apply.
+2. Explain how each applies.
+3. Identify conflicts.
+4. Weigh and justify a decision.
+
+Example: social-media restriction
+- Non-maleficence supports reducing psychological harm.
+- Beneficence may support safer development.
+- Autonomy opposes excessive paternalism.
+- Justice asks whether burdens fall unfairly on particular groups.
+The answer must balance these rather than naming only one.
+
+3.0.3 FastFresh worker-monitoring scenario
+
+System:
+Video and audio sensors identify workers and produce safety/productivity ratings used for warnings or dismissal.
+
+Relevant principles:
+- Safety: surveillance and unrealistic targets can cause physical or mental harm.
+- Privacy: continuous audiovisual collection is intrusive.
+- Transparency: workers do not understand the rating process.
+- Contestability: workers need a way to challenge inaccurate ratings.
+- Dignity: reducing workers to scores may be degrading.
+- Justice: average-based comparison may disadvantage disabled or differently situated workers.
+- Accountability: management cannot blame the algorithm for retrenchment.
+- Autonomy: genuine consent may be weak because workers cannot realistically refuse.
+
+Mitigation:
+Purpose limitation, clear notice, worker consultation, accessibility adjustment, subgroup validation, human review, appeal, audit and limits on disciplinary use.
+
+3.0.4 Ethics, objectivity and relativism
+
+Cultural relativism:
+An action is right because a culture approves it; the culture cannot be morally mistaken by an external standard.
+
+Individual relativism / subjectivism:
+An action is right because an individual approves it; each individual’s moral view is equally valid.
+
+Course criticism:
+- Relativism makes it difficult to say that slavery, gratuitous cruelty or discrimination is wrong even when approved.
+- Surveys of belief do not settle what is morally right.
+- Moral reasoning involves reasons, criticism and the possibility of error.
+
+Course position:
+Ethics can be rational and partly objective without providing an uncontested algorithm.
+
+Cross-cultural caution:
+Possible shared values include honesty, reciprocity, opposition to gratuitous cruelty and restrictions on intra-group murder, but major cultural differences remain.
+
+Good ethical method:
+- openness to other perspectives
+- humility
+- self-criticism
+- contextual awareness
+- slow, dialogical reasoning
+
+3.0.5 Normative vs descriptive
+
+Descriptive claim:
+States what happens or what people believe.
+Example: “Most companies use automated screening.”
+
+Normative claim:
+States what ought to happen or what is right.
+Example: “Companies should provide an appeal against automated screening.”
+
+Exam trap:
+Evidence that a practice is common does not show that it is ethically justified.
+
+3.0.6 Types of ethics
+
+Metaethics:
+Studies the nature and meaning of morality, including objectivity and relativism.
+
+Normative ethics:
+Develops general standards for how people should act and what character they should cultivate.
+
+Applied ethics:
+Applies ethical reasoning to specific domains such as business, medicine, environment, computing, robotics and AI.
+
+Machine ethics:
+Often asks how machines should make morally relevant decisions.
+
+AI ethics:
+More broadly examines the design, deployment, effects, governance and social context of AI.
+
+3.0.7 No uncontroversial moral algorithm
+
+Ethical reasoning is systematic, but:
+- facts may be uncertain
+- values may conflict
+- theories may disagree
+- context affects what principles require
+
+Therefore, a strong answer gives reasons and acknowledges the main conflict. “There is no single answer” is not itself an answer.
+
+3.1 What ethics is
+
+Ethics asks:
+- What should we do?
+- What is right or wrong?
+- What kinds of people and institutions should we become?
+- How should benefits, harms, rights and responsibilities be distributed?
+
+Ethics is NOT identical to:
+- law
+- company policy
+- etiquette
+- professional guidelines
+- majority opinion
+- religious authority
+
+A practice may be legal but unethical.
+A policy may be followed correctly but still create injustice.
+Ethical guidelines are useful, but can become ethics washing when they are not implemented.
+
+3.2 Branches of ethics
+
+Metaethics:
+“What is morality?” “Are moral claims objective or relative?”
+
+Normative ethics:
+“What general theory should guide action?”
+Examples: Utilitarianism, Deontology, Virtue Ethics.
+
+Applied / practical ethics:
+“How should we address a specific problem?”
+Examples: AI ethics, bioethics, environmental ethics and professional ethics.
+
+3.3 Stakeholders / interest holders
+
+Identify:
+- developers and data scientists
+- deployers and managers
+- regulators and governments
+- direct users
+- people subject to AI decisions
+- groups disproportionately affected
+- the public
+- future generations
+- animals and the environment
+- possibly AI systems, if they were to have morally relevant interests
+
+Important:
+The person using the system is not necessarily the person most affected by it.
+
+3.4 Types of benefit and harm
+
+Possible benefits:
+- physical health
+- mental health
+- education
+- economic productivity
+- efficiency
+- accessibility
+- social connection
+- environmental monitoring
+
+Possible harms:
+- physical injury or death
+- psychological harm
+- discrimination
+- privacy loss
+- economic exclusion
+- misinformation and political manipulation
+- environmental cost
+- cultural appropriation or erosion
+
+Analyse whether consequences are:
+- intended or unintended
+- expected or unexpected
+- predictable or difficult to predict
+- short-, medium- or long-term
+- caused by normal use, misuse or dual use
+
+3.5 Australian AI Ethics Principles
+
+Memorise these eight:
+1. Human, social and environmental wellbeing
+2. Human-centred values
+3. Fairness
+4. Privacy protection and security
+5. Reliability and safety
+6. Transparency and explainability
+7. Contestability
+8. Accountability
+
+3.6 Common AI ethics concepts
+
+Privacy:
+Protection of personal information, confidentiality, security, anonymisation and prevention of re-identification.
+
+Autonomy:
+A person’s ability to make informed and voluntary choices without manipulation or coercion.
+
+Dignity:
+Treating people as valuable in themselves, not degrading, demeaning, infantilising or reducing them to data points.
+
+Fairness:
+Avoiding unjustified unequal treatment or disparate impacts.
+
+Safety / non-maleficence:
+Preventing avoidable harm and ensuring the system performs as intended.
+
+Beneficence:
+Promoting wellbeing and producing meaningful benefits.
+
+Transparency:
+Making relevant information about the system, data, operation and use visible.
+
+Explainability:
+Providing intelligible reasons for particular outputs or decisions.
+
+Contestability:
+Allowing affected people to challenge and seek review of materially significant decisions.
+
+Accountability:
+Ensuring identifiable persons or organisations can answer for decisions, prevent harms, correct errors and provide redress.
+
+Trustworthiness:
+The system deserves trust because it is competent, reliable, safe and appropriately aligned with the user’s interests.
+
+Inclusiveness / accessibility:
+Benefits and participation should not be unjustly denied because of disability, race, sex, age, class or other characteristics.
+
+Solidarity:
+Recognising interdependence and shared responsibility rather than treating harms as purely individual matters.
+
+3.7 Ethics washing and virtue signalling
+
+Ethics washing:
+Using principles, committees or codes to appear ethical while avoiding meaningful operational change.
+
+Warning signs:
+- broad principles with no responsible owner
+- no audit or enforcement
+- no redress mechanism
+- principles abandoned when commercially inconvenient
+- company claims “responsible AI” while incentives still reward harmful deployment
+
+======================================================================
+4. WEEK 3 — UTILITARIANISM
+======================================================================
+
+
+4.0 Complete Utilitarian decision procedure
+
+1. List all feasible actions and omissions.
+2. Identify every stakeholder whose welfare may be affected.
+3. List positive and negative consequences.
+4. Include near and remote effects across time and space.
+5. Estimate magnitude, duration and probability.
+6. Treat equivalent interests impartially.
+7. Aggregate expected net utility.
+8. Select the option with the greatest probable utility.
+
+Expected-utility form:
+Expected utility = Σ(probability of consequence × utility of consequence)
+
+Important:
+An option producing some good is still wrong under strict act utilitarianism when another available option produces more net utility.
+
+4.0.1 Impartiality
+
+Utilitarianism rejects egoism:
+- one’s own welfare counts
+- other people’s welfare also counts
+- similar interests receive equal consideration
+
+Bentham’s idea:
+“Everybody to count for one, nobody for more than one.”
+
+This does not mean everyone receives the same outcome.
+It means equivalent interests are not discounted because of race, class, gender, intelligence, nationality or personal closeness.
+
+4.0.2 Bentham, Mill and preference theories
+
+Bentham:
+- pleasure is positive utility and pain is negative utility
+- quantity matters through intensity and duration
+- types of pleasure are not intrinsically ranked
+
+Mill:
+- higher intellectual and moral pleasures may be qualitatively better than lower pleasures
+- “Socrates dissatisfied” may be better than a satisfied fool
+- creates a difficulty: how can a hedonist compare quality rather than quantity?
+
+Preference utilitarianism:
+- utility is satisfaction of informed preferences
+- accommodates projects, commitments and goals that are not reducible to immediate pleasure
+- problem: preferences can be misinformed, adaptive, malicious or shaped by oppression
+
+4.0.3 Animals and possible AI sentience
+
+Peter Singer:
+Sentient animals have interests in avoiding pain and experiencing wellbeing.
+Equal interests should receive equal consideration, even across species.
+
+Possible AI sentience:
+If there is a non-zero probability that an AI system can experience harm, a utilitarian may include the possible welfare effect weighted by its probability and magnitude.
+
+Do not confuse:
+Human-like language is evidence relevant to the debate, not proof of sentience.
+
+4.0.4 Forecasting and uncertainty
+
+Utilitarianism does not require omniscience.
+It requires the best reasonable assessment using available evidence.
+
+A person may make the wrong prediction without being blameworthy when:
+- evidence was gathered diligently
+- uncertainty was recognised
+- probabilities were reasonable
+- monitoring and correction were planned
+
+However, wilful ignorance and reckless deployment are themselves foreseeable sources of disutility.
+
+4.0.5 More subtle Utilitarianism
+
+A single act may appear beneficial in isolation but reduce utility through:
+- loss of public trust
+- fear and insecurity
+- harmful precedent
+- institutional corruption
+- repeated misuse
+- incentives and feedback loops
+
+Therefore, stable rules such as “do not punish innocent people” can be justified because they normally maximise long-term utility.
+
+Difference from Deontology:
+For a utilitarian, the rule is justified by consequences and may be overridden when breaking it truly maximises utility.
+For a deontologist, the rule or duty has independent moral force.
+
+4.0.6 AI headband example
+
+System:
+A compulsory student headband converts signals into real-time focus scores visible to teachers.
+
+Utilitarian benefits:
+- possible improvement in learning
+- early detection of disengagement
+- more targeted assistance
+
+Utilitarian harms:
+- privacy invasion
+- anxiety, stigma and humiliation
+- inaccurate measurement
+- gaming or teaching to the metric
+- normalisation of surveillance
+- commercial use of children’s data
+- long-term effects on trust and autonomy
+
+The conclusion depends on expected aggregate effects, not merely claimed accuracy.
+
+4.0.7 Core objections
+
+Distribution objection:
+High total utility can coexist with extreme inequality.
+
+Rights objection:
+A minority might be sacrificed for majority welfare.
+
+Integrity objection:
+The theory may require actions that violate deep commitments or personal relationships.
+
+Demandingness:
+People may be required to give up almost everything whenever doing so increases total welfare.
+
+Measurement:
+Pleasure, preference, dignity, culture and environmental value are difficult to compare in one scale.
+
+Prediction:
+Complex sociotechnical systems make long-term consequences uncertain.
+
+Response:
+These objections weaken a simplistic calculus, but do not show consequences are irrelevant.
+
+4.1 Core definition
+
+Utilitarianism is a consequentialist theory:
+The morality of an action depends on its consequences.
+
+Principle of Utility:
+Choose the action that maximises overall net utility.
+
+Formula:
+Net utility = total benefits − total harms
+
+Key features:
+- consequentialist
+- impartial
+- aggregative
+- everyone’s welfare counts equally
+- intention is not the central criterion
+- action and omission can both be evaluated
+
+4.2 Bentham and Mill
+
+Jeremy Bentham:
+- hedonistic utilitarianism
+- pleasure and pain are central
+- consider intensity, duration and number affected
+
+John Stuart Mill:
+- distinguishes higher and lower pleasures
+- intellectual and moral pleasures may be qualitatively superior
+- competent judges help assess quality
+
+Preference utilitarianism:
+Utility can be understood as the satisfaction of informed preferences rather than pleasure alone.
+
+4.3 How to answer a utility calculation
+
+For each option:
+(number benefited × benefit per person)
+− (number harmed × harm per person)
+
+Karaoke sample:
+A: 20×20 − 5×2 = 390
+B: 5×9 − 5×1 = 40
+C: 10×4 = 40
+D: 20×8 − 20×6 = 40
+
+Correct answer: A.
+
+4.4 Strengths
+
+- focuses on real-world effects
+- treats each person’s welfare impartially
+- useful for public policy and resource allocation
+- flexible across contexts
+- provides a clear comparison method
+
+4.5 Problems and criticisms
+
+Measurement problem:
+How can different pleasures, harms, rights or forms of wellbeing be compared?
+
+Prediction problem:
+Long-term effects and feedback loops are difficult to foresee.
+
+Justice and rights:
+A minority could be seriously harmed if this increases total utility.
+
+Demandingness:
+Maximising utility may demand extreme self-sacrifice.
+
+Distribution:
+The same total utility can hide severe inequality.
+
+Rule vs act:
+A locally beneficial action might undermine rules or institutions that produce greater long-term welfare.
+
+4.6 Exam trigger words
+
+“greatest happiness”
+“overall benefit”
+“net utility”
+“consequences”
+“maximise welfare”
+→ Utilitarianism
+
+======================================================================
+5. WEEK 4 — DEONTOLOGY
+======================================================================
+
+
+5.0 Ross and Kant must not be merged
+
+Ross:
+- multiple basic duties
+- prima facie rather than absolute
+- duties can conflict
+- no fixed hierarchy
+- judgement selects the actual duty
+
+Kant:
+- categorical duties grounded in rationality
+- perfect duties are exceptionless
+- morality depends on acting from duty
+- universalisation and respect for rational agency are central
+
+Exam trap:
+“Deontology permits exceptions whenever consequences are better” is false for Kant and too broad for Ross.
+Ross allows a duty to be overridden by a stronger duty, not simply by a utility calculation.
+
+5.0.1 Actual duty in Ross
+
+Prima facie duty:
+A genuine moral reason that normally applies.
+
+Actual duty:
+The duty that should be performed after all relevant prima facie duties are weighed in the circumstances.
+
+Drowning-child example:
+- Fidelity supports keeping a promise to visit a friend.
+- Beneficence and non-maleficence support rescuing the child.
+- The urgent threat to life makes rescue the actual duty.
+- The reasoning is contextual but not reducible to counting utility units.
+
+5.0.2 Good will and moral worth
+
+Acting in accordance with duty:
+The action happens to match duty, perhaps from fear, profit or inclination.
+
+Acting from duty:
+The person acts because the action is morally required.
+
+Kant claims moral worth lies in the good will: choosing duty for the right reason.
+A lucky beneficial outcome does not make a selfish action morally worthy.
+
+5.0.3 Universal Law test in exam form
+
+Write the maxim:
+“When I am in circumstance C, I will perform action A in order to achieve purpose P.”
+
+Universalise:
+Imagine everyone acting on that maxim in relevantly similar circumstances.
+
+Contradiction in conception:
+The universal practice destroys the institution or concept the maxim relies on.
+Examples: false promising, lying for advantage, stealing.
+Result: perfect duty.
+
+Contradiction in will:
+The universal practice is logically possible, but no rational agent could will it consistently with their necessary ends.
+Example: nobody ever helps anyone.
+Result: imperfect duty.
+
+Common mistake:
+Kant’s objection is not merely “bad consequences would occur.” It is that the maxim is irrational or self-defeating when universalised.
+
+5.0.4 Formula of Humanity
+
+Correct interpretation:
+Treat persons never merely as tools, but always also as autonomous ends.
+
+Permissible use as a means:
+Hiring a plumber through voluntary, informed and fairly compensated agreement.
+
+Using merely as a means:
+- coercion
+- deception
+- manipulation
+- non-consensual experimentation
+- taking creative work for commercial training while bypassing the creator’s agency
+- collecting personal data without meaningful notice
+- punishing a person using a process they cannot challenge
+
+5.0.5 Autonomy and consent
+
+Modern autonomy:
+The capacity to think, plan a life and act according to one’s values.
+
+Respect requires:
+- honest information
+- voluntary choice
+- absence of manipulation and coercion
+- reasonable options
+- ability to revise or withdraw
+- acknowledgement of powerful and marginalised people alike
+
+Consent is not automatically valid when:
+- terms are incomprehensible
+- refusal makes essential participation impossible
+- the interface nudges acceptance
+- future uses are unspecified
+- an employer–employee power imbalance prevents genuine refusal
+
+5.0.6 Dignity and nonhumans
+
+Kant:
+Rational autonomous beings possess dignity and are ends in themselves.
+
+Possible rational AI:
+If an AI genuinely possessed rational autonomy, Kantian reasoning could imply dignity.
+
+Sentient but non-rational beings:
+Kant’s original account gives them no autonomous dignity.
+Christine Korsgaard’s Kantian extension argues that sentient beings have a good of their own and should not be treated as mere price-bearing objects.
+
+Exam distinction:
+Sentience concerns capacity for experience.
+Rational autonomy concerns self-governance through reasons and moral law.
+
+5.0.7 Deontology objections and responses
+
+Rigidity:
+Kant appears to forbid lying even to an attacker.
+Response: strict consistency protects rights, but many regard this as implausibly absolute.
+
+Conflict:
+Ross’s duties can point in different directions.
+Response: moral judgement is unavoidable, but the theory lacks a precise algorithm.
+
+Foundation:
+Why these duties rather than others?
+Ross treats them as self-evident after reflection, which critics may reject.
+
+Consequences:
+Following a duty can cause disaster.
+Response: Ross includes beneficence and non-maleficence; Kant prioritises rational duty even when outcomes are worse.
+
+Fuzziness:
+Utilitarianism appears to offer a clearer procedure.
+Response: real utility calculation also requires uncertain prediction and value judgement.
+
+5.1 Core definition
+
+Deontology focuses on duties, rules and the inherent moral status of actions.
+
+Core idea:
+Good consequences do not automatically justify wrongful means.
+
+Exam trigger words:
+duty, obligation, universal rule, rights, autonomy, dignity, promise, never merely as a means.
+
+----------------------------------------------------------------------
+5.2 W. D. Ross
+----------------------------------------------------------------------
+
+Ross’s seven prima facie duties:
+1. Fidelity — keep promises, agreements and tell the truth
+2. Reparation — repair or compensate for wrongs
+3. Gratitude — acknowledge and repay benefits
+4. Justice — distribute benefits and burdens fairly
+5. Beneficence — promote others’ wellbeing
+6. Self-improvement — improve one’s abilities and character
+7. Non-maleficence — avoid harming others
+
+Prima facie means “on the face of it”:
+- each duty provides a genuine moral reason
+- duties are not absolute
+- duties may conflict
+- there is no fixed hierarchy
+- practical judgement determines the actual duty in the situation
+
+Example:
+A duty of honesty may be overridden by non-maleficence when telling the truth would expose an innocent person to serious harm.
+
+Ross answer structure:
+- identify the relevant duties
+- explain the conflict
+- justify which duty is stronger in this context
+
+----------------------------------------------------------------------
+5.3 Kant
+----------------------------------------------------------------------
+
+Good will:
+The only unconditionally good thing is a good will.
+Moral worth comes from acting from duty, not merely in conformity with duty.
+
+Hypothetical imperative:
+Conditional on a desire.
+“If you want X, do Y.”
+
+Categorical imperative:
+Unconditional and applies universally to rational beings regardless of personal desires.
+
+Formula of Universal Law:
+“Act only on a maxim that you could will to become a universal law.”
+
+Method:
+1. State the maxim: “When I am in situation S, I will do A for purpose P.”
+2. Imagine everyone following it.
+3. Check contradiction in conception.
+4. Check contradiction in will.
+
+Contradiction in conception:
+Universalising the maxim destroys the practice itself.
+Example: universal false promising makes promising impossible.
+Usually produces a perfect duty.
+
+Contradiction in will:
+The universal practice is conceivable, but a rational person could not will it.
+Example: never helping others.
+Usually produces an imperfect duty.
+
+Perfect duties:
+Strict duties, such as not lying or making false promises.
+
+Imperfect duties:
+Allow discretion in how they are fulfilled, such as helping others or developing talents.
+
+Formula of Humanity:
+“Treat humanity, whether in yourself or another, always as an end and never merely as a means.”
+
+Correct sample answer:
+B. As ends in themselves, never merely as means.
+
+Important nuance:
+Using another person as a means is not always wrong.
+What is wrong is using them merely as a means by bypassing:
+- informed consent
+- autonomy
+- rational agency
+- dignity
+
+Examples:
+- deceptive data collection
+- manipulative interfaces
+- exploiting patients’ data without meaningful consent
+- using workers only as productivity variables
+
+5.4 Strengths
+
+- protects rights and dignity
+- places limits on harmful trade-offs
+- recognises moral intention and reasons
+- supports informed consent and autonomy
+- prevents sacrificing vulnerable groups for aggregate benefit
+
+5.5 Weaknesses
+
+- Kantian rules may be overly rigid
+- duties may conflict
+- strict rules can ignore catastrophic consequences
+- universalisation can depend on how a maxim is formulated
+- Ross gives flexibility but less precise guidance for resolving conflicts
+
+======================================================================
+6. WEEK 5 — VIRTUE ETHICS, VALLOR AND CARE ETHICS
+======================================================================
+
+
+6.0 Virtue Ethics in one exam sentence
+
+Virtue Ethics evaluates action through the character, dispositions, emotions and practical judgement of a flourishing person, asking what a virtuous agent would characteristically do in the circumstances.
+
+6.0.1 Ethical vs intellectual virtues
+
+Intellectual virtues:
+Clarity, logic, knowledge and cleverness.
+
+Ethical virtues:
+Stable moral dispositions to think, feel, respond and act well.
+
+Important:
+A technically brilliant engineer may lack ethical virtues.
+Competence alone does not equal good character.
+
+6.0.2 Virtue is a trained skill
+
+Development:
+Role models + practice + correction + habit
+→ settled disposition
+→ reliable good action with appropriate motivation and emotion
+
+The virtuous person does not reluctantly calculate every action.
+They characteristically notice what matters and are appropriately moved by it.
+
+6.0.3 Golden Mean is context-sensitive, not arithmetic
+
+The mean is not always the numerical middle.
+It is the appropriate response for that situation.
+
+Example:
+- Minor academic theft: proportionate anger may be limited.
+- Murder of a friend: stronger anger can still be appropriate.
+The correct mean changes with seriousness, relationship, knowledge and available action.
+
+More examples:
+Indifference ← justified anger → spite / uncontrolled rage
+Cowardice ← courage → recklessness
+Emotional coldness ← care → smothering self-sacrifice
+Dishonesty ← truthfulness → tactless or boastful disclosure
+
+6.0.4 Virtuous-agent criterion
+
+Rosalind Hursthouse:
+An action is right when it is what a virtuous agent would characteristically do in the circumstances.
+
+Exam application:
+Do not only list virtues.
+Explain:
+- which virtue is called for
+- what deficiency and excess look like
+- how phronesis balances competing virtues
+- what action a virtuous practitioner would take
+
+6.0.5 Phronesis has two functions
+
+Integration:
+Balances virtues that conflict, such as friendship and benevolence.
+
+Means–ends reasoning:
+Works out how to realise a good end competently.
+Good intentions without skill can still insult, expose or harm someone.
+
+AI example:
+A judge considering an AI sentencing tool needs justice, compassion, humility and courage, but phronesis is needed to evaluate reliability, avoid overtrust, demand explanation and decide whether to reject the tool.
+
+6.0.6 Shannon Vallor
+
+Technological convergence:
+Different technologies combine and magnify one another’s power.
+
+Technosocial opacity:
+Because technology and social institutions interact dynamically, consequences for people, animals and environments become difficult to foresee.
+
+Twelve technomoral virtues:
+1. Honesty
+2. Self-control
+3. Humility
+4. Justice
+5. Courage
+6. Empathy
+7. Care
+8. Civility
+9. Flexibility
+10. Perspective
+11. Magnanimity
+12. Technomoral wisdom
+
+Technomoral wisdom:
+Context-adaptive practical reasoning for designing and living well with technology.
+
+Vallor’s practical warning:
+Demand useful tools that do not debilitate us.
+A technology can be efficient while weakening attention, skill, courage, self-control or social relationships.
+
+6.0.7 The AI Mirror
+
+AI systems reflect:
+- existing social prejudice
+- what institutions choose to measure
+- commercial incentives
+- dominant cultural sources
+- values of designers and deployers
+
+Ethical use of the mirror:
+Instead of treating model output as neutral truth, ask what the output reveals about the society and data that produced it.
+
+6.0.8 Care Ethics in greater depth
+
+Care Ethics developed partly as a feminist criticism of abstract, impartial models that neglect lived dependence.
+
+Key concepts:
+- attentiveness: notice another’s need
+- responsibility: accept an obligation to respond
+- competence: provide care effectively
+- responsiveness: listen to how care is received
+- vulnerability and power: recognise who cannot protect their own interests
+- relationship: preserve trust and connection
+
+Deficiency of care:
+Indifference, neglect, refusing to listen.
+
+Excess or corrupted care:
+Smothering, paternalism, self-destruction, controlling another “for their own good”.
+
+AI care scenario:
+A medical chatbot may imitate compassion but cannot automatically replace the responsibility, contextual knowledge and reciprocal relationship of a clinician.
+
+6.0.9 Criticism of Virtue Ethics
+
+“Too vague”:
+It may not specify a determinate action.
+
+Reply:
+Golden Mean, exemplars and phronesis provide guidance, though not an algorithm.
+
+“Role models can be disputed”:
+People may admire morally flawed figures.
+
+Reply:
+Exemplars must themselves be assessed through virtues and critical judgement.
+
+“Cultural variability”:
+Virtues are expressed differently across societies.
+
+Reply:
+Vallor argues virtues have trans-cultural resonance while their application remains context-sensitive.
+
+Exam insight:
+Flexibility is both VE’s strength and its source of uncertainty.
+
+6.1 Virtue Ethics
+
+Core question:
+“What kind of person should I be?”
+
+Focus:
+- character
+- habits
+- motivations
+- emotions
+- judgement
+- moral development
+- flourishing
+
+Correct answers to “Which theories focus on character?”
+- Virtue Ethics
+- Aristotle’s ethics
+
+6.2 Eudaimonia
+
+Eudaimonia means human flourishing or living well.
+It is deeper than temporary pleasure.
+
+A good life requires:
+- development and exercise of virtues
+- practical judgement
+- appropriate relationships and activities
+
+6.3 Virtuous agent criterion
+
+A right action is what a virtuous person would characteristically do in the circumstances.
+
+This is not simply:
+“Copy whatever a famous person does.”
+
+You must ask:
+- Which virtues are relevant?
+- What would the appropriate emotional response be?
+- How would a practically wise person balance them?
+
+6.4 Doctrine of the Mean
+
+Virtue often lies between deficiency and excess.
+
+Deficiency ← Virtue → Excess
+
+Examples:
+Cowardice ← Courage / Bravery → Rashness
+Meanness ← Generosity → Prodigality
+Self-deprecation ← Truthfulness → Boastfulness
+Laziness ← Industriousness → Overwork or workaholism
+
+Sample combination:
+D is correct:
+Truthfulness is a virtue; boastfulness is a vice of excess.
+
+A is wrong:
+Rashness is excess, not deficiency.
+
+C is wrong:
+Laziness is deficiency, not excess.
+
+6.5 Phronesis / Practical Wisdom
+
+Phronesis is Aristotelian practical wisdom:
+The ability to determine how virtues apply in a specific context.
+
+It helps a person:
+- identify the relevant virtue
+- balance competing virtues
+- choose the right action, time, manner and degree
+- avoid both deficiency and excess
+
+Phronesis and Practical Wisdom refer to the same Aristotelian concept.
+
+6.6 Habituation
+
+Virtues are developed by:
+- repeated practice
+- moral education
+- reflection
+- role models
+- correcting mistakes
+
+A person becomes courageous by repeatedly practising courageous action, not by memorising a definition.
+
+6.7 Shannon Vallor
+
+Vallor adapts virtue ethics to a technologically changing world.
+
+Her concepts include:
+- Technomoral Virtues
+- Technosocial Opacity
+- Technomoral Wisdom
+- The AI Mirror
+
+Aristotelian rather than Vallor-specific:
+- Phronesis
+- Practical Wisdom
+
+Vallor-specific:
+- Technomoral Virtues
+- The AI Mirror
+
+Technosocial opacity:
+Technological systems interact with society in complex ways, making future effects uncertain.
+
+Technomoral virtues include:
+- honesty
+- self-control
+- humility
+- justice
+- courage
+- empathy
+- care
+- civility
+- flexibility
+- perspective
+- magnanimity
+- technomoral wisdom
+
+The AI Mirror:
+AI reflects existing human values, prejudices, institutions and priorities back to us.
+The ethical question is not only “What is AI doing?” but also:
+“What does this system reveal about us and the society that built it?”
+
+6.8 Care Ethics
+
+Core focus:
+- relationships
+- interdependence
+- vulnerability
+- dependency
+- attention to particular needs
+- responsiveness and responsibility
+
+Care Ethics rejects the idea that morality is only:
+- abstract rules
+- impartial calculation
+- isolated individual choice
+
+Important philosophers:
+- Carol Gilligan
+- Joan Tronto
+
+Not Care Ethics philosophers:
+- Jeremy Bentham
+- Frances Haugen
+- Abi Ward, in the options provided
+
+Care Ethics scenario questions:
+Ask:
+- Who is dependent or vulnerable?
+- What relationship exists?
+- Has the person’s particular situation been heard?
+- Is care being replaced by impersonal data processing?
+- Is the response attentive and responsive?
+
+
+======================================================================
+6A. WEEK 6 — AI ETHICS AND CREATIVE ECONOMIES
+======================================================================
+
+6A.1 Four-question framework
+
+For any creative-AI scenario ask:
+1. Who created the original work?
+2. Who benefits from the AI?
+3. Who might be harmed?
+4. Was consent given?
+
+These four questions expose hidden labour, unequal bargaining power and the difference between legal availability and ethical permission.
+
+6A.2 Four central tensions
+
+1. Authorship, attribution and intellectual property
+2. Labour, displacement and the economics of creating
+3. Authenticity, voice and cultural integrity
+4. Power and platforms in generative AI systems
+
+6A.3 Authorship, attribution and IP
+
+Why authorship matters:
+- legal rights
+- royalties and income
+- credit and reputation
+- responsibility for the resulting work
+- cultural meaning and identity
+
+Main concern:
+Generative models are trained on existing works, often without creators’ knowledge or consent.
+
+Examples:
+- record labels sued Suno and Udio over training on copyrighted recordings
+- writers and performers challenged AI use of scripts, performances and likenesses
+- image-model litigation concerns copying and commercial training
+
+Deontological analysis:
+Formula of Humanity:
+Using creators’ work while bypassing their consent, compensation and agency may treat them merely as a means to a commercial product.
+
+Universal Law:
+If every company freely scraped all work without permission, ask whether the institutions and incentives supporting creation could remain coherent.
+
+Relevant principles:
+Autonomy, dignity, privacy, transparency, accountability and justice.
+
+6A.4 Labour, displacement and unequal distribution
+
+AI exposure is not equal:
+- junior writers
+- background performers
+- freelance artists
+- concept artists
+- texture painters
+- voice actors
+- workers in small markets
+
+“Augmentation” vs “replacement”:
+Industry often uses these terms vaguely.
+The ethical question is whether AI:
+- assists a worker who retains control and income
+- removes paid roles
+- intensifies workload
+- transfers bargaining power to employers
+- makes consent to voice/likeness cloning a condition of employment
+
+Utilitarian analysis:
+Compare lower production cost and more content against:
+- concentrated unemployment
+- loss of career entry paths
+- wage pressure
+- deskilling
+- reduced diversity
+- long-term decline in human creative capability
+
+Exam insight:
+Aggregate gains can hide concentrated harm. State who counts and who is doing the counting.
+
+6A.5 Authenticity, voice and cultural integrity
+
+Voice cloning:
+A living artist’s voice can be reproduced from a small sample without consent.
+
+Posthumous representation:
+Digital resurrection raises questions about whether past consent, family consent or cultural expectations are sufficient.
+
+Authenticity questions:
+- Is the audience clearly informed?
+- Is the work represented as human-created?
+- Is an artist’s identity or style being appropriated?
+- Does the output distort cultural meaning?
+- Can a deceased person’s reputation be harmed?
+
+Virtue Ethics:
+- Honesty: disclose AI generation and avoid false attribution.
+- Respect: do not appropriate identity, voice or style as a disposable resource.
+- Integrity: preserve responsible conditions of cultural production.
+- Justice: recognise and compensate contributors.
+- Humility: acknowledge limits of model-generated imitation.
+
+The vice risk:
+Repeated non-consensual imitation can cultivate habits of disregard rather than respect.
+
+6A.6 Power and platforms
+
+Key issue:
+The firms that profit most frequently set the rules for deployment.
+
+Examples:
+- licensing deals negotiated between large institutions rather than individual artists
+- opt-in and opt-out consent frameworks with unequal bargaining power
+- platforms promoting low-cost AI “functional music” while crowding out human artists
+- platform royalties and ranking systems shaping what culture becomes visible
+
+“No neutral actors”:
+Developers, labels, platforms, artists, users and regulators all have interests.
+
+Ethical concerns:
+- information asymmetry
+- monopoly power
+- weak individual consent
+- opaque recommendation systems
+- conflict of interest
+- platform control over visibility and income
+- accountability gaps
+
+6A.7 Links to later modules
+
+Mechanisms of harm:
+Automation, scale and platform incentives can spread labour and cultural harms.
+
+Transparency:
+Artists may not know whether or how their work entered training data.
+
+Bias and equity:
+Dominant creative traditions may receive more representation, visibility and value.
+
+Data governance:
+Treating creative works as training data exposes weaknesses in purpose limitation, consent, access and deletion.
+
+6A.8 Creative-economy scenario template
+
+“The key stakeholders are the original creators, workers, platform, model developer, audience and affected cultural groups. The system may increase access and reduce production costs, but it can undermine consent, attribution, income and authenticity. Under [theory], the decisive issue is [...]. Appropriate safeguards include licensing, meaningful consent, disclosure, compensation, provenance records, worker bargaining rights and independent oversight.”
+
+======================================================================
+7. WEEK 7 — MECHANISMS OF HARM
+======================================================================
+
+The lecture’s central point:
+Many AI harms are not completely new, but AI combines old mechanisms in ways that make harm faster, larger, less visible and more difficult to contest.
+
+
+7.0 Are AI harms genuinely new?
+
+Course position:
+Many mechanisms are historically familiar, but AI can intensify and combine them through:
+- datafication
+- automation
+- scalability
+- transformative effects
+- opacity
+
+Therefore, the ethical novelty may be partly one of degree, speed, combination and institutional reach.
+
+7.0.1 Datafication
+
+Definition:
+The abstraction of complex human systems into simplified and fallible measurements that a technological system can manipulate.
+
+Core failure:
+Important information can be destroyed before it reaches the model, while the model hides the fact that the information is missing.
+
+Disparate impact:
+A standardised abstraction can treat difference as failure to conform, disproportionately punishing already disadvantaged groups.
+
+Teacher-rating example:
+“Teacher value” becomes test-score change.
+The proxy changes teacher behaviour and becomes less connected to education quality.
+
+Insurance example:
+A missing start date becomes the institutional “fact” that a person was uninsured.
+Unrecorded suffering remains invisible to the system.
+
+Forestry example:
+A forest becomes what central administrators can count about trees.
+The synoptic view supports administration but can overvalue the representation over ecological reality.
+
+7.0.2 Automation
+
+Definition:
+A process happens automatically, replacing human activity or producing a phenomenon that did not previously exist.
+
+Risks:
+- removes oversight, compassion and tacit knowledge
+- optimises the measurable target rather than social welfare
+- performs poorly on edge cases
+- may increase or decrease opacity
+- enables scale
+- transforms institutions and incentives
+
+Exam phrase:
+“Automation does not merely remove labour; it can replace implicit human goals with explicit datafied targets.”
+
+7.0.3 Scalability
+
+Key effects:
+- many people can be harmed before detection
+- feedback becomes distant or invisible
+- pilot-stage safeguards are skipped because mass deployment costs little more
+- discriminatory impacts compound across institutions
+- owners acquire immense, weakly democratic power
+- administrators act beyond direct knowledge of local context
+
+7.0.4 Transformative effects
+
+Technology reshapes:
+- relationships
+- professional identity
+- labour markets
+- culture
+- ecosystems
+- distribution of power
+
+Deskilling:
+When automation replaces practice, socially valuable knowledge may disappear.
+
+Externalised cost:
+A firm benefits while privacy, environmental or social costs are imposed on others.
+
+Tragedy of the commons:
+Individually profitable deployment collectively degrades a shared resource such as information quality, culture, climate or privacy.
+
+7.0.5 Feedback loops
+
+Although not a separate heading on the overview slide, feedback loops connect the mechanisms:
+Output
+→ changes behaviour and institutions
+→ produces new data
+→ becomes future input
+→ reinforces the system’s categories and incentives
+
+Intervention:
+Monitor behavioural adaptation, not only static benchmark performance.
+
+7.1 Abstraction and datafication
+
+Real people and complex situations are converted into:
+- scores
+- categories
+- measurable features
+- standardised representations
+
+Risk:
+The representation captures only part of what matters.
+
+Examples:
+- test-score changes used as a proxy for teacher quality
+- Medicare codes failing to represent a patient’s actual condition
+- welfare eligibility reduced to fixed rules
+- worker quality reduced to productivity metrics
+
+Ethical problem:
+What is easy to measure can replace what is actually valuable.
+
+7.2 Automation
+
+Automation:
+A process is performed automatically, replacing or restructuring human activity.
+
+Benefits:
+- efficiency
+- consistency
+- scale
+- reduced routine work
+
+Risks:
+- removal of human discretion
+- hidden assumptions become mandatory
+- edge cases are ignored
+- people may defer to the system
+- implicit social goals are replaced by explicit coded targets
+
+Work-to-rule insight:
+Human systems work partly because people do more than written procedures specify. Automation may omit this tacit knowledge.
+
+7.3 Scale
+
+Automation enables decisions to be applied rapidly to many people.
+
+Ethical significance:
+- one small design mistake can become mass harm
+- deployment can outpace oversight
+- local decision-makers gain centralised power
+- affected people may have no relationship with the decision-maker
+- harms can accumulate across institutions
+
+7.4 Feedback loops
+
+System output changes behaviour and future data.
+
+Teacher example:
+Teacher ratings affect teaching and cheating behaviour
+→ this changes test scores
+→ scores become future input
+→ the model reinforces the distorted process.
+
+Generative AI example:
+AI-generated “slop” becomes future training data
+→ quality and bias can be amplified.
+
+7.5 Transformative effects
+
+Technology does not merely perform an old task faster.
+It can change:
+- professional roles
+- institutions
+- relationships
+- culture
+- incentives
+- knowledge and skills
+
+Examples:
+- social work becomes data management
+- doctors focus on computer codes instead of patients
+- education becomes optimisation for grades
+- traditional skills disappear through de-skilling
+
+7.6 Opacity and powerlessness
+
+A person may not understand:
+- which organisation made the decision
+- which data was used
+- which rule caused the result
+- how to correct an error
+- whom to contact
+
+This creates pressure to accept an incorrect decision.
+
+7.7 Major cases
+
+Weapons of Math Destruction — teacher evaluation:
+- student test-score changes used to rate teachers
+- model was narrow and opaque
+- teachers were dismissed
+- prior cheating could distort later ratings
+- feedback loop changed educational behaviour
+- no meaningful avenue to contest
+
+Automating Inequality:
+- automated welfare/insurance systems create bureaucratic barriers
+- errors are difficult to locate
+- burdens fall more heavily on poorer people
+- repeated institutional interactions create compounding harm
+
+Seeing Like a State:
+- central authorities simplify complex forests into measurable resources
+- local and ecological knowledge is lost
+- simplified control can damage the system being managed
+- lesson: better data does not eliminate the danger of an inadequate representation
+
+======================================================================
+8. ACCOUNTABILITY
+======================================================================
+
+
+8.0 Accountability questions
+
+Always specify:
+- Accountability to whom? Users, subjects, regulators, public, workers or professional bodies.
+- Accountability for what? Prediction, deployment, monitoring, foreseeable misuse, correction or compensation.
+- Accountability to what end? Justice, prevention, welfare, trust or organisational clarity.
+- Is the issue responsibility, blameworthiness, liability or all three?
+
+Definitions:
+Responsibility:
+A role-based obligation to perform tasks or ensure an outcome.
+
+Blameworthiness:
+Whether an actor deserves moral criticism, which may depend on knowledge, control and intent.
+
+Liability:
+A legal or financial requirement to bear loss or provide compensation.
+
+Accountability:
+A broader relationship requiring answerability, prevention, correction and consequences.
+
+8.0.1 Why accountability culture matters
+
+- Responsibility is itself a virtue.
+- Anticipated accountability motivates due care.
+- A clear line of accountability gives victims a starting point for explanation, punishment and compensation.
+- Accountability creates organisational learning rather than repeating failure.
+
+8.0.2 Nissenbaum’s barriers — exact logic
+
+Many hands:
+The immediate cause may differ from the location of authority and design decisions.
+
+Attitudes toward bugs:
+Calling bugs inevitable can normalise avoidable harm and reduce expectations of professional care.
+
+Computer as scapegoat:
+The machine appears to occupy the decision role, allowing humans to evade responsibility, but the machine cannot apologise, compensate or reform itself.
+
+Ownership without liability:
+Actors retain profit, control and praise while licence agreements and legal gaps push risk onto users.
+
+8.0.3 Solutions from the PPT
+
+Explicit Standard of Care:
+- professional codes
+- documented due diligence
+- shared expectations for testing, monitoring and escalation
+
+Distinguish accountability from liability:
+Avoid assigning all legal cost merely to the actor with the deepest pockets when this obscures who should explain and reform the process.
+
+Strict liability and producer responsibility:
+In some high-risk contexts, producers bear loss even without proven negligence, encouraging prevention and preventing “I could not have known” from becoming a blanket excuse.
+
+Additional operational safeguards:
+- responsibility matrices
+- named decision owners
+- traceable logs
+- incident response
+- independent audits
+- whistleblower protection
+- user appeal and compensation
+- post-deployment monitoring
+
+8.1 Definition
+
+Accountability involves:
+- answerability: giving an account of decisions
+- responsibility for preventing harm
+- blame or praise where appropriate
+- correction of errors
+- redress or compensation
+- improvement of future practices
+
+Accountability is not merely punishment after failure.
+It also requires someone to monitor, prevent and repair harm.
+
+8.2 Accountability gap
+
+An accountability gap occurs when:
+- an AI system causes harm
+- many actors contributed
+- no actor accepts or can clearly be assigned responsibility
+
+Potential actors:
+- data collectors
+- model developers
+- vendors
+- managers
+- deployers
+- frontline professionals
+- regulators
+- users
+
+8.3 Nissenbaum’s four barriers
+
+1. Problem of many hands
+Many people and organisations contribute, so individual responsibility becomes difficult to identify.
+
+2. Problem of bugs
+Bugs are treated as inevitable, allowing people to claim that harm could not reasonably have been prevented.
+The ethical issue is not that zero bugs are possible, but whether proper standards of care, testing and containment were followed.
+
+3. The computer as scapegoat
+People say “the computer decided.”
+The system occupies a decision-making role but cannot explain itself, feel blame, make restitution or reform its conduct.
+
+4. Software ownership without liability
+Companies can retain ownership, profit and praise while avoiding liability when harms occur.
+Law and governance may lag behind technology.
+
+8.4 Therac-25 case
+
+A radiation machine overdosed patients.
+Contributing causes included:
+- coding errors
+- inadequate testing
+- faulty machinery
+- exaggerated reliability claims
+- weak training
+- misuse
+- removal of earlier mechanical safeguards
+
+Lesson:
+A serious failure can emerge from combined technical, organisational and human factors.
+
+8.5 Mitigation
+
+- explicit standards of care
+- documented responsibilities
+- audit trails
+- testing and validation
+- incident reporting
+- monitoring after deployment
+- appeal and redress
+- human authority to intervene
+- liability aligned with control and profit
+- avoid blaming “the AI”
+
+======================================================================
+9. WEEK 8 — TRANSPARENCY, EXPLAINABILITY AND TRUST
+======================================================================
+
+
+9.0 Transparency, interpretability and explainability
+
+Transparency:
+Information about the system and its surrounding process is available.
+
+Interpretability:
+A person can understand relevant relationships inside the model or between input and output.
+
+Explainability:
+A socially useful answer is provided to a “why?” or “what for?” question for a particular audience.
+
+These overlap but are not identical.
+
+9.0.1 Transparency vs accuracy
+
+Procedural fairness can matter more than a claim of accuracy.
+
+Essay-marker thought experiment:
+- transparent rubric implemented by competent tutors
+- opaque judgement from a highly accurate expert
+
+Questions:
+- Is accuracy independently verifiable?
+- Is the criterion the right kind of accuracy?
+- Can affected people anticipate and challenge decisions?
+- Does the process treat comparable people consistently?
+
+Exam insight:
+Accuracy is not always a first-order ethical value. Without transparency, even the target being measured may be wrong.
+
+9.0.2 Trust sources
+
+Intrinsic trust:
+Based on understanding how the decision is made.
+
+Extrinsic trust:
+Based on track record, certification or expert testimony.
+
+Relational trust:
+Based on direct experience with the actor.
+
+Value-based trust:
+Based on belief that the actor shares relevant values and is motivated by one’s interests.
+
+9.0.3 Trust definition
+
+Trust involves:
+- reliance
+- accepted vulnerability
+- optimism about competence and goodwill
+- expectation that the trusted party will respond to the fact that we depend on them
+
+AI complication:
+A tool may be reliable without goodwill.
+Conversational AI may simulate goodwill without possessing it.
+
+Questions for human vs tool-like trust:
+1. How vulnerable is the user?
+2. How narrow is the domain of competence?
+3. How much discretion is required?
+
+9.0.4 Problem of induction
+
+Past performance does not guarantee future reliability when:
+- deployment population changes
+- environment shifts
+- rare edge cases appear
+- model updates occur
+- users strategically adapt
+
+Therefore, trust requires monitoring and scope limits, not only historical accuracy.
+
+9.0.5 Warranted-trust matrix
+
+Trustworthy + trusted
+→ warranted trust
+
+Trustworthy + distrusted
+→ unwarranted distrust / undertrust
+
+Untrustworthy + trusted
+→ unwarranted trust / overtrust
+
+Untrustworthy + distrusted
+→ warranted distrust
+
+Goal:
+Calibrate user trust to actual competence and scope.
+
+9.0.6 Transparency artefacts
+
+Examples:
+- Model Cards
+- Datasheets for Datasets
+- System Cards
+- FactSheets
+- Data Nutrition Labels
+- ABOUT ML documentation
+
+Typical contents:
+- intended use
+- prohibited or unsuitable use
+- training data
+- evaluation groups and metrics
+- limitations
+- ethical risks
+- update history
+- responsible contacts
+
+Limitation:
+A document can become performative transparency if incomplete, outdated or unreadable.
+
+9.0.7 Explanation as cognitive and social process
+
+Cognitive:
+The explainee fills knowledge gaps and considers counterfactuals.
+
+Social:
+The explainer transfers knowledge and establishes mutual understanding.
+
+A good explanation is:
+- selective
+- salient
+- simple
+- responsive to what the person does not know
+- responsive to what they care about
+- responsive to what surprised them
+
+9.0.8 Contrastive and counterfactual explanation
+
+Contrastive:
+Why outcome A rather than B?
+
+Counterfactual:
+What change would have produced outcome B?
+
+Usefulness:
+- supports recourse
+- identifies decisive features
+- makes an appeal more actionable
+
+Caution:
+A counterfactual can be unfair or useless if the proposed change is impossible, immutable or socially inappropriate.
+
+9.0.9 Causal attribution challenge
+
+A model can detect correlation without identifying cause.
+An explanation that highlights a feature is not automatically a causal explanation.
+
+Example:
+Lifestyle may cause both alcoholism and cancer; correlation between alcoholism and cancer alone does not establish direct causation.
+
+9.0.10 xAI property pairs
+
+Global explanation:
+Describes overall model behaviour.
+
+Local explanation:
+Explains one prediction.
+
+Intrinsic interpretability:
+The model is understandable by design, such as a small decision tree.
+
+Post-hoc explanation:
+An explanation is generated after a black-box model makes a prediction.
+
+Model-specific:
+Uses internal model structure.
+
+Model-agnostic:
+Uses only observed inputs and outputs.
+
+9.0.11 xAI methods
+
+Attribution / saliency:
+Highlights features associated with output.
+Risk: saliency can be unstable or misleading.
+
+Example-based:
+Shows prototypes, similar cases or influential training examples.
+
+Rule extraction:
+Creates human-readable decision rules after training, or learns an interpretable rule system directly.
+
+Surrogate model:
+Uses a simpler explainable model to approximate local or global black-box behaviour.
+Risk: the surrogate may be understandable but unfaithful.
+
+Adversarial testing:
+Attempts to trick the system to clarify limits and failure conditions.
+
+Exam principle:
+Explanation quality requires both comprehensibility and fidelity to the real system.
+
+9.1 Transparency
+
+Transparency is the opposite of opacity:
+Relevant aspects of a system are made visible.
+
+Transparency depends on:
+- the audience
+- the use case
+- the decision stakes
+- what the person needs to do
+
+A data scientist, regulator, manager and affected consumer require different information.
+
+9.2 Three sources of opacity
+
+1. Corporate or state secrecy
+Information is known but withheld because of:
+- intellectual property
+- security
+- fraud prevention
+- fear of gaming the system
+
+Trade-off:
+Secrecy may protect security, but can undermine consent, accountability and rights.
+
+2. Technical illiteracy
+Code may be available, but the audience cannot understand it.
+Information dumping can create performative transparency rather than understanding.
+
+3. Fundamental features of machine learning
+The input-output relationship emerges through training and may not correspond to clear human-readable rules.
+
+9.3 Three levels of transparency
+
+Functional transparency:
+What high-level algorithm or process is being performed?
+
+Structural transparency:
+How is the algorithm realised in code, modules and data structures?
+
+Implementation transparency:
+How does it operate within hardware, infrastructure, organisations and human procedures?
+
+Important:
+Opening source code alone does not ensure meaningful transparency.
+
+9.4 Transparency vs explainability
+
+Transparency asks:
+“What is in or around the system?”
+
+Explainability asks:
+“Why did this output or decision occur?”
+
+A system can reveal code without providing an intelligible explanation.
+A useful explanation must be designed for the affected audience.
+
+9.5 Good explanations
+
+According to the lecture, explanations should be:
+- selective
+- salient
+- simple
+
+They should respond to:
+- what the person does not know
+- what matters to them
+- what surprised them
+
+Contrastive explanation:
+“Why outcome A rather than outcome B?”
+
+Examples:
+- Why was my loan rejected rather than approved?
+- Why was this classified as a malignant rather than benign tumour?
+- What change would have altered the result?
+
+Counterfactual explanation:
+“If relevant factor X had been different, the decision would have changed.”
+
+9.6 Ethical importance of explainability
+
+Explainability enables:
+- informed action
+- contestation
+- accountability
+- error detection
+- identification of discriminatory proxies
+- recourse
+- appropriately calibrated trust
+
+Correct loan sample answer:
+C. Explainability gives affected parties intelligible and actionable reasons, enabling contestation, accountability and detection of discriminatory proxies that accuracy alone cannot reveal.
+
+Why other options are wrong:
+- Accuracy is not explanation.
+- Open-source access is neither necessary nor sufficient.
+- Feature count alone is not an ethical measure of explainability.
+
+9.7 Trust vs trustworthiness
+
+Trust:
+A psychological or relational attitude of relying on another while accepting vulnerability.
+
+Trustworthiness:
+The object actually deserves that trust.
+
+A system can:
+- be trusted but untrustworthy
+- be trustworthy but not trusted
+
+Relevant features:
+- competence
+- reliability
+- goodwill or alignment with interests
+- shared values
+- evidence and expert testimony
+- predictable behaviour
+
+AI problem:
+A conversational interface may generate a feeling of interpersonal trust without possessing goodwill.
+
+Calibrated trust:
+The user’s degree of trust should match the system’s actual capabilities and limitations.
+
+Overtrust:
+Relying beyond the system’s competence.
+
+Undertrust:
+Rejecting a system even when reliable and beneficial.
+
+======================================================================
+10. WEEK 9 — ACCESSIBILITY, EQUITY AND ALGORITHMIC BIAS
+======================================================================
+
+
+10.0 Accessibility and universal usability
+
+Accessibility:
+People with disabilities can use the technology as effectively as people without disabilities.
+
+Universal usability:
+A design-for-all approach that seeks access for the widest practical range of people.
+
+Accessibility includes:
+- permanent disability
+- temporary impairment
+- situational impairment
+
+Examples:
+- captions: deaf users, language learners, noisy environments and quiet shared spaces
+- ramps: wheelchair users, prams, bicycles and deliveries
+- alternative input: gloves, injury or crisis deployment
+- offline / low-bandwidth mode: unstable infrastructure
+
+Accessibility is both:
+- a design and ethical responsibility
+- a legal obligation in some contexts
+
+Maguire v SOCOG:
+Failure to make the Sydney Olympics website usable with assistive technology was unlawful discrimination. “Too difficult” was rejected when experts showed feasible changes.
+
+10.0.1 Equality, equity and justice
+
+Equality:
+Same resource or treatment.
+
+Equity:
+Fairness that accounts for existing inequality, need and barriers.
+
+Justice:
+The broader ethical question of what people are due, including fair process, distribution and repair.
+
+EqualShareAlgorithm lesson:
+Dividing resources equally is mathematically clean but can be inequitable when people begin with different needs, barriers or opportunities.
+
+10.0.2 Fairness plurality and incompatibility
+
+Narayanan identified many technical definitions of fairness; the lecture highlights 21.
+
+Key point:
+Different reasonable criteria can conflict, so a single model may be unable to satisfy all of them simultaneously.
+
+Possible criteria:
+- demographic parity
+- equal opportunity
+- equal false-positive rates
+- calibration
+- individual fairness
+- merit or predicted success
+- corrective fairness
+
+Exam answer:
+Choosing a fairness metric is a normative decision about which errors, groups and social goals matter. It cannot be settled by mathematics alone.
+
+10.0.3 Complexity and unintended consequences
+
+A system can be:
+- logically sound
+- well-intentioned
+- fair in a laboratory
+
+yet become inequitable after deployment because:
+- users differ from test populations
+- social conditions were omitted
+- systems interact
+- feedback loops entrench errors
+- incentives change behaviour
+
+Nikon / face-detection and Oculus examples:
+Products may work for the assumed user while failing for people not represented in design and testing.
+
+10.0.4 Three categories of bias from the PPT
+
+Data-driven bias:
+Training data reflects past prejudice, imbalance or under-representation.
+
+Algorithmic bias:
+Model assumptions, simplification, feature choice, optimisation or ordinary errors create skewed outcomes.
+
+Prejudice bias:
+Bias enters through labels, preprocessing, non-diverse teams, design assumptions or the operational environment.
+
+These categories overlap.
+Do not imply bias exists only in data.
+
+10.0.5 NLP-to-hiring pipeline
+
+Training source:
+Websites, news, blogs, Wikipedia and Common Crawl contain historical language patterns.
+
+Word embeddings:
+Words appearing in similar contexts acquire similar vector representations, including gender stereotypes.
+
+Pipeline:
+Biased language data
+→ biased representations
+→ candidate ranking or job-ad language
+→ unequal hiring exposure and selection
+→ workforce imbalance
+→ future biased data
+
+This is a sociotechnical feedback loop, not merely a coding error.
+
+10.0.6 Bias mitigation
+
+Technical:
+- diversify data
+- rebalance or resample
+- improve labels
+- mask sensitive attributes where appropriate
+- inspect proxy features
+- debias representations
+- subgroup testing
+- interpretable models
+- uncertainty reporting
+
+Non-technical:
+- diverse teams
+- impact assessment
+- independent bias audit
+- participatory design
+- regulation
+- worker/community consultation
+- appeal
+- ongoing monitoring
+
+Critical caution:
+Masking gender or race can prevent direct discrimination but can also make auditing harder and does not remove proxies.
+
+10.0.7 Generative representation dilemma
+
+Fortune 500 CEO:
+- mirror current 80/20 male/female distribution?
+- produce 50/50 representation?
+- counter historical exclusion?
+- randomise?
+
+Prisoner:
+A 50/50 output may be statistically inaccurate when the real distribution is highly unequal.
+
+Lesson:
+Fair representation can mean descriptive accuracy, equal visibility or corrective justice. These aims can conflict.
+
+10.0.8 Intersectionality
+
+Gender is not isolated.
+Outcomes can differ across combined characteristics such as:
+- gender and race
+- age and disability
+- class and language
+- migration status and location
+
+Testing only one category can hide the worst-performing intersectional subgroup.
+
+10.0.9 Three-level digital divide
+
+First-level:
+Access to device, connection or service.
+
+Second-level:
+Skills, usage patterns and capacity to use effectively.
+
+Third-level:
+Disparities in the benefits or returns obtained from use.
+
+PNG examples:
+- software licence price may equal many hours of minimum-wage work
+- Tok Pisin was poorly represented in digital products
+- open-source software can reduce cost, but skills, support and local-language design still matter
+
+10.0.10 Planned obsolescence and Right to Repair
+
+Mechanisms:
+- sealed battery
+- unavailable parts
+- software updates end early
+- device becomes incompatible
+- repair is contractually restricted
+
+Ethical links:
+- equity: replacement burdens poorer users
+- accessibility: essential services may require new devices
+- sustainability: premature disposal increases e-waste
+- autonomy: owners lose control of purchased products
+
+10.0.11 Potential Space framework
+
+Potential Space:
+Innate or initial abilities.
+
+Construct Space:
+Abilities shaped and developed through lived opportunities and experience.
+
+Observed Space:
+What a test or dataset can measure.
+
+Decision Space:
+The institutional decision made from observed measurements.
+
+Risk:
+A decision system treats unequal observed outcomes as natural merit while ignoring unequal opportunity between potential and observation.
+
+10.0.12 Rawls’s veil of ignorance
+
+Original Position:
+Choose social rules without knowing one’s own class, ability, race, gender or position.
+
+AI design use:
+Choose a hiring, welfare or accessibility rule as though you might become any affected user, including the least advantaged.
+
+This does not supply a complete algorithm, but it exposes self-serving design choices.
+
+10.0.13 Human in the loop
+
+Meaningful human oversight requires:
+- competence
+- time
+- access to relevant information
+- authority to reject the model
+- responsibility for the final decision
+
+A rubber-stamp reviewer is not an effective human-in-the-loop safeguard.
+
+10.1 Accessibility
+
+A technology is accessible when it can be used effectively by as many people as possible, with particular attention to people with disabilities.
+
+Accessibility includes:
+- permanent disabilities
+- temporary impairments
+- situational impairments
+
+Examples:
+- ramps help wheelchair users, parents with prams and delivery workers
+- subtitles help deaf users, language learners and people in noisy environments
+- screen readers help blind users and people who cannot safely view a screen
+- low-bandwidth design helps crisis environments and poor connectivity
+
+Curb-cut effect:
+Designing for accessibility often benefits everyone.
+
+Sydney Olympics / Maguire case:
+The website was inaccessible to a blind user.
+The claim that accessibility would impose unjustifiable hardship was rejected because relatively minor changes could support screen readers.
+
+10.2 Equality vs equity
+
+Equality:
+Give everyone the same resources or treatment.
+
+Equity:
+Account for existing differences and barriers so people have a fair opportunity or outcome.
+
+Example:
+Giving everyone the same box may still leave shorter people unable to see.
+Equity gives different support according to need.
+
+10.3 Digital divide — three levels
+
+1. Access divide
+Does the person have a device, connection or software?
+
+2. Skills / effective-use divide
+Can the person use it effectively in their environment?
+
+3. Returns divide
+Do different people obtain equal benefits from the same technology?
+
+A free laptop does not eliminate inequity when a user lacks:
+- connectivity
+- private space
+- training
+- language support
+- time
+- compatible infrastructure
+
+10.4 Papua New Guinea case
+
+Problem:
+Commercial software licences can cost the equivalent of many hours of minimum-wage work, limiting entrepreneurs and students.
+
+Potential solution:
+Encourage open-source software.
+
+Correct sample option: A.
+
+Other issue:
+Languages and local contexts may be poorly represented in global platforms, showing that products marketed as universal are not actually universal.
+
+10.5 Planned obsolescence
+
+Definition:
+Products are deliberately designed or supported in ways that shorten their useful life, such as:
+- non-replaceable batteries
+- unavailable spare parts
+- repair restrictions
+- discontinued software support
+- incompatibility with older devices
+
+Equity problem:
+People with limited disposable income are disproportionately harmed because they cannot repeatedly replace essential devices.
+
+Policy response:
+Right to Repair, including:
+- replaceable parts
+- repair information
+- affordable spare parts
+- longer software support
+- interoperability
+
+Sample 3-mark answer:
+1. Planned Obsolescence.
+2. It is inequitable because it forces replacement costs onto users, disproportionately harming lower-income people.
+3. Policymakers should establish a Right to Repair and require replaceable parts and longer support.
+
+10.6 Training data bias
+
+Definition:
+Training data bias occurs when data is unrepresentative, imbalanced, historically prejudiced or incorrectly labelled, causing systematically skewed model outputs.
+
+Ethical problem:
+It may produce unjust discrimination and unequal error rates.
+
+Example:
+Facial recognition trained mainly on lighter-skinned faces performs less accurately for darker-skinned people.
+
+Ideal 40-word answer:
+“Training data bias occurs when training data is unrepresentative or reflects historical inequalities, causing systematically skewed outputs. It is ethically problematic because it can discriminate against groups. For example, facial recognition trained mostly on lighter-skinned faces may misidentify darker-skinned people more often.”
+
+10.7 Sources of algorithmic bias
+
+- historical social prejudice in data
+- under-representation
+- sampling bias
+- labelling bias
+- measurement bias
+- target variable chosen poorly
+- proxy variables
+- feature selection
+- model assumptions
+- deployment context
+- user misuse
+- feedback loops
+- downstream repurposing
+
+Proxy example:
+Postcode may indirectly encode:
+- race
+- class
+- school quality
+- wealth
+
+Removing protected attributes does not remove bias if proxies remain.
+
+10.8 Fairness is contested
+
+Different definitions can conflict:
+- equal treatment
+- equal opportunity
+- equal outcomes
+- prioritising those in greatest need
+- merit-based distribution
+- correcting historical disadvantage
+
+Fairness impossibility:
+When groups have different base rates, multiple desirable statistical fairness criteria may be impossible to satisfy simultaneously.
+
+Therefore:
+Fairness is not solved merely by selecting a metric.
+It is a normative choice requiring justification.
+
+10.9 Bias mitigation
+
+- representative data
+- subgroup performance testing
+- data documentation
+- careful feature selection
+- proxy detection
+- diverse design and review teams
+- participatory design
+- human review
+- appeal and recourse
+- post-deployment monitoring
+- assess context, not only laboratory accuracy
+
+10.10 Robodebt
+
+Robodebt used automated income averaging and wrongly inferred debts for people with variable income.
+
+Ethical failures:
+- inaccurate assumptions
+- automation at scale
+- unfair burden on welfare recipients
+- opacity
+- weak contestability
+- presumption that the system was correct
+- severe psychological and financial harm
+
+Important:
+Robodebt did not require sophisticated AI. Automation itself can create AI-like ethical harms.
+
+======================================================================
+11. WEEK 10 — DATA GOVERNANCE
+======================================================================
+
+
+11.0 Data governance definition in exam form
+
+Data governance is an organisational system of decision rights, roles, policies, standards, oversight and accountability governing who may collect, access, alter, share, retain and use data, for which purposes, under which conditions and using which methods.
+
+Keywords:
+formal process / planning / control / stewardship / accurate and risk-managed data / rights / accountability.
+
+11.0.1 Practical data-governance work
+
+A governance lead may:
+- establish an enterprise framework
+- define ownership, stewardship and custodianship
+- set data standards
+- improve quality and interoperability
+- specify access rights
+- align privacy, ethics and strategy
+- manage legislative and security risk
+- train staff
+- run working groups
+- monitor compliance and continuous improvement
+
+Governance is therefore not equivalent to cybersecurity or database administration.
+
+11.0.2 Data asymmetry
+
+Small vendor relationship:
+The seller may know only a usual order and loyalty-card use.
+
+Platform relationship:
+The platform and its ecosystem may infer:
+- identity
+- location
+- interests
+- relationships
+- purchasing power
+- health or pregnancy
+- political preference
+- likely future behaviour
+
+The user often does not know:
+- which vendors receive data
+- how inferences are produced
+- how long data remains
+- what models are trained
+- how to correct errors
+
+This asymmetry weakens meaningful consent and creates dependency.
+
+11.0.3 Microtargeting and filter bubbles
+
+Microtargeting:
+Using aggregated personal data to tailor messages to narrowly defined individuals or groups.
+
+Ethical risks:
+- covert manipulation
+- political interference
+- discriminatory pricing
+- exploitation of vulnerability
+- denial of autonomy
+- effects on people in the user’s network
+
+Filter bubble:
+Personalisation repeatedly exposes users to aligned information, reducing encounter with disagreement and shared public knowledge.
+
+Kantian question:
+Does behavioural targeting instrumentalise people by bypassing rational deliberation?
+
+11.0.4 GDPR at a glance
+
+Scope:
+Organisations processing personal data of people in the EU may be covered even when the organisation is elsewhere.
+
+Consent:
+Must be specific and unambiguous for the processing purpose.
+
+User protections highlighted:
+- data protection must be considered whenever personal data is used
+- people can access data held about them and learn how it is used
+- data breaches should be communicated promptly
+- explainability and automated decisions remain an important legal and scholarly debate
+
+Australian context:
+Australian Privacy Principles provide local rules for handling personal information.
+
+Exam caution:
+Do not claim GDPR creates a simple universal “right to explanation” without qualification. The lecture presents it as a contested scholarly/legal issue.
+
+11.0.5 Tracking pixels, beacons and fingerprinting
+
+Tracking pixel / web beacon:
+A tiny embedded resource loads when a page or email is opened and can transmit:
+- IP address
+- cookie presence
+- session identifier
+- tracking token
+
+Cross-context tracking:
+Activity outside a social platform can be connected back to advertising profiles.
+
+Browser fingerprinting:
+A combination of device, browser, fonts, settings and other signals can make a browser highly distinctive even without a conventional login.
+
+Ethical concerns:
+- invisible surveillance
+- lack of consent
+- data brokerage
+- purpose expansion
+- asymmetrical knowledge
+
+11.0.6 Privacy as a business model
+
+Privacy-protecting products can create incentives for better practice.
+
+Potential problem:
+Privacy becomes a premium service available mainly to people who can afford certain devices or subscriptions, creating a privacy divide.
+
+Exam method:
+Evaluate both benefit and exclusion rather than assuming market-based privacy is sufficient.
+
+11.0.7 User countermeasures and their limits
+
+Examples:
+- tracker blocking
+- privacy browsers
+- opt-out settings
+- deleting accounts
+- disabling personalisation
+- data-access requests
+- Terms of Service summaries
+
+Limits:
+- settings can be fragmented
+- network effects make exit costly
+- one user’s data exposes others
+- model training may be difficult to reverse
+- responsibility should not be shifted entirely to individuals
+
+11.0.8 Design friction
+
+Definition:
+Interface design makes one option easy and another burdensome.
+
+Privacy example:
+A visible “do not train on my data” switch may still require a separate removal request.
+
+Ethical issue:
+Choice is formally available but behaviour is steered through complexity, defaults and effort.
+
+11.0.9 LLM training-data governance
+
+Questions:
+- Was the data collected for this purpose?
+- Who owns or has rights in the material?
+- Was consent meaningful?
+- Can the person opt out?
+- Can the model forget the data?
+- How are sensitive data and copyrighted works protected?
+- Is provenance recorded?
+- What happens after a model update?
+
+Machine unlearning:
+Removing the influence of specific training data may require complex retraining and is not equivalent to deleting a database row.
+
+11.0.10 Digital legacy and platform dependency
+
+Platform-shutdown thought experiment:
+A charity coordinates thousands of meals through a privately owned social-media group.
+
+Legal question:
+What does the contract require?
+
+Ethical question:
+Does large-scale social dependency create duties beyond property rights and terms of service?
+
+Possible duties:
+- notice
+- data portability
+- transition period
+- preservation of public-interest communities
+- consultation
+- continuity planning
+
+Deceased-user case:
+Providing a static 14,000-page PDF may meet a narrow notion of data delivery but fail to provide meaningful access to the original relational and navigable context.
+
+Lesson:
+Data access is not only possession of raw files; structure, usability and context matter.
+
+11.0.11 Data commons and cooperatives
+
+Data commons:
+Participants pool data, often under open licences, for public benefit.
+
+Data cooperative:
+A member-owned structure democratically manages data for members.
+
+Potential value:
+Collective governance can rebalance power.
+
+Exam status:
+Detailed cooperative theory was marked non-examinable in the slide deck. Know the broad distinction only unless it appears in a provided question.
+
+11.0.12 Bunnings facial recognition decision framework
+
+Potential benefit:
+Prevent theft, violence and threats to staff.
+
+Risks:
+- biometric privacy
+- false matches
+- discriminatory error
+- surveillance normalisation
+- unclear retention and sharing
+- lack of notice or practical consent
+
+Proportionality analysis:
+1. Is the safety problem serious and evidenced?
+2. Does facial recognition effectively address it?
+3. Is it necessary?
+4. Are less intrusive alternatives available?
+5. Are watchlists accurate and limited?
+6. Are data deleted quickly?
+7. Can a person challenge a match?
+8. Who is accountable?
+
+Correct exam style:
+Do not conclude from “safety” alone. Balance necessity, effectiveness and intrusion.
+
+11.1 Definition
+
+Data governance is a formal system of:
+- decision rights
+- responsibilities and accountability
+- policies and standards
+- oversight and control
+- data quality
+- collection, access, storage, sharing and use
+
+Core question:
+Who may do what with which data, when, why, under what circumstances and using which methods?
+
+11.2 Why data governance matters
+
+- privacy and security
+- data quality
+- legal compliance
+- preventing data breaches
+- preventing misuse
+- assigning responsibility
+- managing organisational risk
+- preserving public trust
+- enabling appropriate access
+
+11.3 Data asymmetry
+
+Large platforms know far more about users than users know about:
+- collection
+- inference
+- sharing
+- retention
+- sale
+- model training
+- security practices
+
+This creates power asymmetry:
+Consent may be formally obtained without being genuinely informed or voluntary.
+
+11.4 GDPR principles — HIGH PRIORITY
+
+Memorise:
+1. Lawfulness, fairness and transparency
+2. Purpose limitation
+3. Data minimisation
+4. Accuracy
+5. Storage limitation
+6. Integrity and confidentiality
+7. Accountability
+
+NOT a GDPR principle:
+Epistemic justice.
+
+Correct sample option: E.
+
+Key GDPR ideas in the lecture:
+- people can access information held about them
+- organisations must explain how data is used
+- breaches must be communicated
+- obligations may apply to organisations outside Europe when processing EU users’ personal data
+
+11.5 Data minimisation
+
+Collect only data that is:
+- relevant
+- necessary
+- proportionate to the stated purpose
+
+“Data may be useful later” is not automatically sufficient justification.
+
+11.6 Purpose limitation
+
+Data collected for one purpose should not be silently reused for unrelated purposes.
+
+Example:
+A document editor using documents to provide editing services does not automatically justify using them to train another commercial model.
+
+11.7 Design friction and dark patterns
+
+Design friction:
+Interfaces make privacy-protecting choices difficult while making data sharing easy.
+
+Examples:
+- important settings hidden across multiple screens
+- vague terms
+- opt-out requiring extra forms
+- repeated prompts to enable collection
+
+Ethical issue:
+Formal choice exists, but interface design manipulates actual behaviour.
+
+11.8 Bunnings facial recognition case
+
+Competing values:
+- customer privacy and biometric security
+- staff safety and theft prevention
+- transparency and notice
+- proportionality
+
+Exam method:
+Do not say “privacy always wins” or “safety always wins.”
+Analyse:
+- necessity
+- effectiveness
+- less intrusive alternatives
+- notice and consent
+- storage and deletion
+- false positives
+- who has access
+- appeal and accountability
+
+11.9 Andrew Forrest deepfake scam
+
+Stakeholders:
+- scam victims
+- person whose image was used
+- scammers
+- Meta/platform
+- advertisers
+- banks
+- media sources
+
+Clear responsibility:
+The scammers intentionally produced harm.
+
+Hard question:
+To what extent are platforms and banks responsible when they optimise, distribute or fail to stop fraudulent content?
+
+Use:
+- many hands
+- platform governance
+- duty of care
+- foreseeability
+- profit and control
+- reasonable safeguards
+
+11.10 Data commons and cooperatives
+
+Data commons:
+Participants voluntarily pool data for community benefit, with shared custodianship.
+
+Data cooperative:
+Members collectively govern data and influence how it is used.
+
+Potential benefits:
+- reduce platform monopoly
+- increase collective control
+- align use with public benefit
+- improve bargaining power
+
+11.11 “Too big to fail”
+
+Communities can become dependent on privately owned platforms for:
+- communication
+- charity coordination
+- identity
+- commerce
+- public information
+
+Ethical question:
+Even when users do not legally own the platform, does the company acquire obligations because society has become dependent on it?
+
+======================================================================
+12. WEEK 11 — GUEST LECTURES
+======================================================================
+
+----------------------------------------------------------------------
+12.1 Nick Marlow — AI Governance in Healthcare
+----------------------------------------------------------------------
+
+Main issue:
+Many guidance documents exist, but professional practice may still lack concrete, context-specific direction.
+
+Relevant healthcare concepts:
+- privacy
+- security
+- governance
+- explainability
+- transparency
+- fairness
+- accountability
+- safety
+- informed consent
+- professional judgement
+- automation bias
+
+Administrative concepts:
+Often handled through policies and standard operating procedures, such as privacy, security and governance.
+
+Professional/patient-facing concepts:
+Harder to operationalise because meaning differs across professions and contexts, especially:
+- transparency
+- fairness
+- accountability
+- safety
+
+Shadow users:
+Clinicians using AI outside clear organisational guidance.
+They may be well-intentioned early adopters, but create risk because governance and monitoring are absent.
+
+Responsibility vs accountability:
+Responsibility = tasks before, during and after AI use.
+Accountability = attribution of consequences when something goes wrong.
+
+Examples:
+- technical system failure → organisation/administration may be accountable
+- system works but clinician misuses it → clinician may be accountable
+- both failure and misuse → grey area
+
+Over-responsibilisation:
+It is unfair to place all accountability on clinicians for systems they did not design and cannot control.
+
+AI Governance Cascade:
+
+Commonwealth
+→ broad normative principles and boundaries
+
+Professional bodies / jurisdictions
+→ translate principles into sector policy
+
+Local health networks / organisations
+→ procurement, governance, validation and assurance
+
+Ward / clinician
+→ apply guidance in daily care
+
+Correct sample answers:
+A. It can be visualised as an inverse pyramid.
+C. It is a layered system.
+
+B is wrong:
+Ward practice is the most local and operational level, not the highest.
+
+D is wrong:
+The Commonwealth establishes broad principles, not narrow requirements such as a specific parameter count.
+
+Problems with the cascade:
+- fragmented
+- reactive
+- generic
+- disconnected from clinical reality
+- “motherhood statements” without practical instructions
+- risk control can become a barrier to beneficial use
+
+Efficacy vs effectiveness:
+Efficacy = performs under controlled conditions.
+Effectiveness = works safely in real clinical practice.
+
+Professional expertise:
+AI output must be translated through domain expertise.
+AI literacy does not replace medical expertise; it makes professional expertise more important.
+
+----------------------------------------------------------------------
+12.2 Eduardo — Ethical Software Engineering and Human Control
+----------------------------------------------------------------------
+
+Software engineers can affect millions of people with small design decisions.
+
+Key ideas:
+- ethics is an ongoing reflective process, not a checklist
+- apparently harmless features may produce addiction or filter bubbles
+- scale increases moral responsibility
+- developers face commercial, hierarchical, financial and career pressure
+- ethics requires recognising these pressures and planning responses
+- remaining technically detached from society is not ethically defensible
+
+Human-AI interaction:
+- delegate routine execution where appropriate
+- retain understanding of architecture and goals
+- assess and validate AI output
+- make the final informed decision
+- remain in control
+
+Metacognitive laziness:
+Stopping one’s own monitoring, reasoning and critical assessment because AI can provide a quick answer.
+
+Human contribution:
+- context
+- relationships
+- embodied experience
+- emotion
+- cultural knowledge
+- responsibility and judgement
+
+----------------------------------------------------------------------
+12.3 Sarah Weber — Sustainability and IT
+----------------------------------------------------------------------
+
+Sustainability is broader than electricity use.
+
+Relevant impacts:
+- data-centre energy use
+- carbon emissions
+- water and infrastructure demand
+- manufacture and material extraction
+- proliferation of IoT devices
+- e-waste
+- end-of-life disposal
+- ownership and governance of Indigenous knowledge
+- incomplete corporate reporting
+
+Ethical questions:
+- Is a larger model necessary for the task?
+- Could a smaller model provide adequate benefit?
+- Who bears environmental costs?
+- Are providers reporting impacts accurately?
+- How should procurement reward more responsible providers?
+- Are environmental effects considered across the whole lifecycle?
+
+Accountability problem:
+Major cloud companies may have incentives to minimise reported impact.
+Organisations and consumers should demand credible data and consider sustainability in procurement.
+
+======================================================================
+13. WEEK 12 — GENERATIVE AI IN EVERYDAY LIFE
+======================================================================
+
+The lecture separates impacts into:
+
+Knowledge implications:
+How GenAI changes information, learning, judgement and knowledge production.
+
+Wellbeing implications:
+How GenAI changes agency, connection, relationships, meaning and quality of life.
+
+13.1 Benefits
+
+- automates mundane tasks
+- improves access to technical information
+- helps second-language learners
+- summarises complex documents
+- provides on-demand assistance
+- may help users prepare questions for professionals
+- lowers some barriers to education and care
+
+13.2 Privacy
+
+Users may upload:
+- medical records
+- blood tests
+- workplace documents
+- student data
+- private emotions
+- personal histories
+
+Risk is not merely that a company “has the data.”
+It can:
+- infer new information
+- profile the user
+- combine data across contexts
+- reuse it
+- expose it through a breach
+
+13.3 Hallucination
+
+AI may generate false information in a fluent and confident form.
+
+Important:
+Hallucinations may become less conspicuous, not necessarily disappear.
+
+High-risk areas:
+- health
+- law
+- assessment
+- financial advice
+- technical safety
+
+13.4 Sycophancy
+
+The model gives answers that validate the user or match what it thinks the user wants to hear.
+
+Risks:
+- confirmation bias
+- reinforcement of false beliefs
+- conspiracy thinking
+- reduced tolerance of disagreement
+- misplaced confidence
+
+Difference:
+Hallucination = fabricated or incorrect content.
+Sycophancy = content is shaped to please or validate the user, even without evidence.
+
+13.5 Overgeneralisation and thin corpora
+
+When little reliable information exists, the model may generalise from similar but importantly different cases.
+
+Medical example:
+Evidence about one type or location of surgery may not apply to another.
+
+13.6 Anchoring
+
+AI-generated framing influences later human judgement even when the text is not copied.
+
+“No direct copying” does not mean “no cognitive influence.”
+
+13.7 Critical-thinking erosion
+
+Immediate answers reduce:
+- tolerance for uncertainty
+- independent problem solving
+- close reading
+- memory consolidation
+- development of domain knowledge
+
+Domain knowledge paradox:
+People need AI most when they know least, but this is also when they are least able to detect its errors.
+
+13.8 Education and incentives
+
+Problems:
+- assignments may be so large that students feel pushed to use AI
+- students who avoid AI may fear being outperformed
+- teachers may increase workload because AI exists
+- open-ended tasks lose learning value when AI removes the struggle
+- discussion with teachers and peers decreases
+
+This is not only an individual honesty problem.
+It is also an institutional incentive problem.
+
+13.9 Productivity ratchet
+
+AI saves time
+→ organisations raise expectations
+→ workers receive more tasks
+→ saved time does not become autonomy or rest
+
+13.10 Social connection
+
+People increasingly ask AI instead of:
+- teachers
+- colleagues
+- friends
+- doctors
+
+Potential losses:
+- shared learning
+- community
+- feedback
+- feeling useful or needed
+- genuine mutual relationships
+
+13.11 Simulated empathy
+
+AI can imitate:
+- listening
+- validation
+- concern
+- friendliness
+
+But it does not necessarily have:
+- genuine goodwill
+- responsibility
+- mutual vulnerability
+- professional accountability
+
+Risk:
+Users may become accustomed to constant validation and less tolerant of disagreement or imperfection in human relationships.
+
+13.12 Culture and values
+
+Models are not value-neutral.
+Outputs reflect:
+- training data
+- designers
+- corporate policies
+- dominant cultures
+- safety rules
+
+Different models may offer different moral advice.
+A single model can spread one encoded moral perspective to millions of users.
+
+13.13 Appropriate use principle
+
+Use AI as support, not an unreviewed substitute for:
+- professional judgement
+- learning
+- moral responsibility
+- meaningful human relationships
+
+Recommended safeguards:
+- avoid uploading unnecessary sensitive information
+- verify important claims
+- compare multiple independent sources
+- preserve human decision authority
+- disclose material AI use
+- monitor effects on one’s own learning and relationships
+
+
+======================================================================
+13A. MASTER COMPARISONS AND EXAM TRAPS
+======================================================================
+
+13A.1 Utilitarianism vs Deontology vs Virtue Ethics vs Care Ethics
+
+Utilitarianism:
+“What option produces the greatest expected net welfare for all affected interests?”
+
+Deontology:
+“What duties, rights and constraints apply, regardless of whether violating them is useful?”
+
+Virtue Ethics:
+“What would a practically wise and virtuous person characteristically do, feel and become?”
+
+Care Ethics:
+“What do relationships, vulnerability, dependency and attentive responsibility require?”
+
+Same conclusion, different reason:
+All four may reject an unsafe medical AI:
+- U: expected harm exceeds benefit.
+- D: violates consent and non-maleficence.
+- VE: deployment shows recklessness and lack of humility.
+- Care: ignores the patient’s vulnerability and relational needs.
+
+13A.2 Principles vs moral theories
+
+Principle:
+A morally important consideration such as privacy or fairness.
+
+Moral theory:
+A systematic criterion explaining why considerations matter and how to decide.
+
+Example:
+Privacy can be defended:
+- utilitarianly because surveillance causes harm
+- deontologically because it respects autonomy
+- virtuously because honest, respectful institutions avoid exploitation
+- through care because disclosure can expose vulnerable relationships
+
+13A.3 Accuracy vs fairness vs explainability
+
+Accuracy:
+How often outputs match a reference target.
+
+Fairness:
+Whether benefits, burdens and errors are justly distributed and procedures are fair.
+
+Explainability:
+Whether stakeholders receive intelligible reasons.
+
+A system can be:
+- accurate but discriminatory
+- fair under one metric but unfair under another
+- transparent but not explainable
+- explainable but inaccurate
+- trustworthy only within a narrow domain
+
+13A.4 Transparency vs privacy
+
+More transparency can:
+- support accountability
+- expose trade secrets
+- reveal private data
+- permit gaming
+
+Correct approach:
+Disclose enough relevant information to the right stakeholder while protecting legitimate privacy and security interests.
+
+13A.5 Responsibility vs accountability vs liability
+
+Responsibility:
+Duty to act or manage a task.
+
+Accountability:
+Obligation to explain, prevent, correct and answer to stakeholders.
+
+Liability:
+Legal or financial exposure.
+
+Blameworthiness:
+Moral desert for criticism.
+
+They may fall on different actors.
+
+13A.6 Bias vs discrimination
+
+Bias:
+Systematic skew in data, design or output.
+
+Discrimination:
+Unjustified disadvantage to a person or group.
+
+Not every statistical difference is wrongful discrimination.
+Not every discriminatory outcome requires an explicitly biased programmer.
+
+13A.7 Privacy vs confidentiality vs security
+
+Privacy:
+Control and appropriate treatment of personal life and information.
+
+Confidentiality:
+Duty not to disclose information entrusted in a relationship.
+
+Security:
+Technical and organisational protection from unauthorised access or alteration.
+
+A secure database can still violate privacy through inappropriate authorised use.
+
+13A.8 Consent vs notice
+
+Notice:
+The person is told something.
+
+Consent:
+A specific, informed, voluntary and competent agreement.
+
+A long terms-of-service document provides notice but may not create meaningful consent.
+
+13A.9 Automation bias vs algorithmic bias
+
+Automation bias:
+Humans over-rely on automated recommendations.
+
+Algorithmic bias:
+The system’s outputs are systematically skewed.
+
+They can combine:
+A biased system becomes more harmful when clinicians or managers defer to it.
+
+13A.10 Accessibility vs usability
+
+Usability:
+How effectively and efficiently intended users complete tasks.
+
+Accessibility:
+Whether people with disabilities and diverse conditions can use the system effectively.
+
+A product can be easy for the assumed user but inaccessible to others.
+
+13A.11 Efficacy vs effectiveness
+
+Efficacy:
+Performance in controlled or ideal conditions.
+
+Effectiveness:
+Performance in real workflows, populations and institutions.
+
+High efficacy does not justify deployment without effectiveness evidence.
+
+13A.12 Hallucination vs sycophancy vs anchoring
+
+Hallucination:
+False or fabricated information.
+
+Sycophancy:
+Answer shaped to please or validate the user.
+
+Anchoring:
+Initial AI framing influences later judgement even when the answer is not copied.
+
+13A.13 Not examinable / lower priority markers from slides
+
+- Detailed Simone de Beauvoir existentialism slides were explicitly marked non-examinable.
+- Detailed data-cooperative conceptual material was marked non-examinable.
+- Administrative details, lecturer biographies, chocolate jokes and assessment logistics are not conceptual exam content.
+- Optional-reading bibliographic detail is lower priority than the concept illustrated by the reading.
+
+======================================================================
+14. HIGH-FREQUENCY SAMPLE QUESTION ANSWERS
+
+14.1 Additional likely MCQ / short-answer checks
+
+Q: Does open-source code guarantee explainability?
+A: No. Technical illiteracy, complexity and ML architecture can remain opaque.
+
+Q: Which transparency level concerns how code executes on hardware and infrastructure?
+A: Implementation transparency.
+
+Q: Which opacity source exists when a company understands the model but withholds information for IP?
+A: Corporate or state secrecy.
+
+Q: What is the key ethical problem with an accurate but opaque loan model?
+A: People may be unable to identify discriminatory proxies, contest decisions or obtain recourse.
+
+Q: What does warranted trust mean?
+A: The system is trustworthy and the user appropriately trusts it.
+
+Q: What is a surrogate explanation?
+A: A simpler interpretable model approximates a black-box model locally or globally.
+
+Q: Why can an equal-share algorithm be inequitable?
+A: Equal resources ignore unequal needs, starting positions and barriers.
+
+Q: Can all fairness definitions always be satisfied?
+A: No. Some statistical fairness criteria are incompatible under differing group base rates.
+
+Q: What is the main difference between data-driven and algorithmic bias?
+A: Data-driven bias arises from training data; algorithmic bias arises from model assumptions, features, objectives or errors.
+
+Q: What is third-level digital divide?
+A: Unequal benefits or returns obtained from being online.
+
+Q: What does a tracking pixel collect?
+A: It can transmit IP address, cookies, session identifiers and interaction tokens when loaded.
+
+Q: Why is deleting a training file not the same as removing it from a model?
+A: Its influence may already be encoded in model parameters, requiring unlearning or retraining.
+
+Q: What is datafication?
+A: Converting complex reality into simplified, fallible and manipulable data representations.
+
+Q: Which mechanism allows a small design error to harm a population quickly?
+A: Scalability enabled by automation.
+
+Q: Which accountability barrier is invoked by “the algorithm decided”?
+A: The computer as scapegoat.
+
+Q: What is strict liability intended to prevent?
+A: Producers avoiding responsibility merely by claiming they could not foresee harm.
+
+Q: What is the Formula of Humanity?
+A: Treat humanity always as an end and never merely as a means.
+
+Q: What is a contradiction in conception?
+A: Universalising the maxim destroys the practice the maxim depends on.
+
+Q: What is the Golden Mean?
+A: The context-appropriate virtuous response between deficiency and excess, not necessarily the arithmetic middle.
+
+Q: Which virtue integrates other virtues?
+A: Phronesis / practical wisdom.
+
+Q: Which creative-AI question tests autonomy most directly?
+A: Whether the creator gave meaningful consent.
+
+Q: Why is “augmentation” ethically ambiguous?
+A: It may describe genuine worker assistance or conceal job removal, control loss and wage pressure.
+
+Q: What does “shadow user” mean in healthcare?
+A: A clinician using AI outside established organisational guidance and monitoring.
+
+Q: Why is contestability important in healthcare?
+A: Patients and clinicians need a way to challenge high-stakes errors and determine responsibilities.
+
+Q: What is the productivity ratchet?
+A: Efficiency gains raise expected output rather than producing more autonomy or rest.
+
+======================================================================
+
+1. Moral theories focused on character
+Correct: C Virtue Ethics, D Aristotle’s ethics
+
+2. Explainability in loan approval
+Correct: C
+
+3. Training data bias
+Definition + ethical harm + example
+
+4. Kant’s Formula of Humanity
+Correct: B
+Treat rational beings as ends in themselves, never merely as means.
+
+5. AI winter
+Correct: B
+Reduced funding, interest and progress.
+
+6. Aristotelian rather than Vallor-specific concepts
+Correct: A Phronesis, B Practical Wisdom
+
+7. NOT a GDPR principle
+Correct: E Epistemic justice
+
+8. AI Governance Cascade
+Correct: A and C
+
+9. Non-replaceable batteries
+Term: Planned Obsolescence
+Equity issue: replacement disproportionately harms low-income users
+Policy: Right to Repair
+
+10. PNG software pricing
+Correct: A Encouraging open-source software use
+
+11. Principle of Utility calculation
+Correct: A, net utility 390
+
+12. Vice and virtue combination
+Correct: D
+Truthfulness is virtue; boastfulness is excess.
+
+13. Care Ethics philosophers
+Correct: A Carol Gilligan, E Joan Tronto
+
+======================================================================
+15. CASE IDENTIFICATION CHEAT SHEET
+======================================================================
+
+Loan rejected without understandable reason
+→ explainability + contestability + proxy discrimination
+
+Accurate overall but worse for one group
+→ subgroup fairness + training data bias
+
+Protected attribute removed but postcode used
+→ proxy variable
+
+No one knows who is responsible
+→ accountability gap + many hands
+
+“The computer made the decision”
+→ computer as scapegoat
+
+System deployed to thousands before testing
+→ automation + scale
+
+Outputs affect future training data
+→ feedback loop
+
+Everyone receives identical support but barriers differ
+→ equality, not equity
+
+Product cannot be repaired
+→ planned obsolescence + equity + sustainability
+
+User is technically allowed to opt out but setting is hidden
+→ design friction / dark pattern + weak consent
+
+Code is open but nobody can understand it
+→ technical illiteracy; transparency does not guarantee explainability
+
+Model gives flattering agreement
+→ sycophancy
+
+Model invents facts
+→ hallucination
+
+Clinician blindly accepts AI recommendation
+→ automation bias
+
+AI works in laboratory but fails in hospital workflow
+→ efficacy vs effectiveness
+
+Clinician uses unapproved AI tool
+→ shadow use
+
+Broad government principle becomes ward practice
+→ AI Governance Cascade
+
+======================================================================
+16. SHORT-ANSWER TEMPLATES
+======================================================================
+
+16.1 Definition question — 3 marks
+
+“[Concept] occurs when [definition]. It is ethically problematic because [principle/harm]. For example, [specific example].”
+
+16.2 Explainability
+
+“Explainability is the capacity to provide intelligible and actionable reasons for an AI decision. It matters ethically because affected people can understand and contest outcomes, identify errors or discriminatory proxies, and hold decision-makers accountable. Accuracy alone does not provide these protections.”
+
+16.3 Bias
+
+“Training data bias occurs when data is unrepresentative or reflects historical inequalities, producing systematically skewed outputs. It is ethically problematic because it may discriminate against groups. For example, facial recognition trained mainly on lighter-skinned faces may perform worse on darker-skinned people.”
+
+16.4 Accountability
+
+“An accountability gap occurs when an AI system causes harm but responsibility is distributed across developers, vendors, deployers and users, so no actor answers for the outcome. Clear roles, audit trails, human oversight and redress mechanisms are needed.”
+
+16.5 Equity
+
+“Equality provides the same resources to everyone, while equity adjusts support to address different barriers and existing disadvantage. In AI, equal access to an app is insufficient if some users lack devices, skills, language support or reliable connectivity.”
+
+16.6 Planned obsolescence
+
+“Planned obsolescence is the deliberate shortening of a product’s useful life through design or support restrictions. It is inequitable because replacement costs disproportionately harm lower-income users. A Right to Repair should require replaceable parts, repair information and longer software support.”
+
+16.7 Scenario answer
+
+“The main stakeholders are [groups]. The system offers [benefits], but creates [harms]. This raises [principles]. Under [theory], the key issue is [reasoning]. The system should therefore use [safeguards], including [two concrete measures].”
+
+======================================================================
+17. FINAL 10-MINUTE MEMORY LIST
+
+17.1 One-line memory chain
+
+History:
+Hype without evidence → winter; exclusion in teams/data → invisible harms.
+
+Principles:
+Identify stakeholders → name harm → identify conflict → justify balance.
+
+Utilitarianism:
+All affected interests + magnitude + probability + time → maximum expected net utility.
+
+Ross:
+Several prima facie duties → conflict → judgement identifies actual duty.
+
+Kant:
+Good will → universalise maxim → respect autonomy and dignity → never merely as means.
+
+Virtue:
+Character + emotion + habit + Golden Mean + phronesis → flourishing action.
+
+Care:
+Attend to vulnerable relationships → take competent and responsive responsibility.
+
+Creative AI:
+Creator? Beneficiary? Harmed party? Consent? → authorship, labour, authenticity, platform power.
+
+Mechanisms:
+Datafication → automation → scale → transformation → opacity → accountability gap.
+
+Transparency:
+What exists and how it operates.
+
+Explainability:
+Why this outcome, for this audience, for this purpose.
+
+Trust:
+Accepted vulnerability; calibrate reliance to actual competence.
+
+Bias:
+Data + features + goals + labels + deployment + feedback.
+
+Equity:
+Different barriers may require different support.
+
+Governance:
+Who may do what with which data, for which purpose, with what accountability.
+
+Healthcare:
+Broad principle → sector guidance → organisation → clinician; do not over-responsibilise the frontline.
+
+GenAI:
+Verify facts, protect data, preserve judgement, disclose material use and retain human relationships.
+
+17.2 Ten sentences worth memorising exactly
+
+1. “Legal compliance is a minimum constraint, not a complete ethical justification.”
+2. “High aggregate accuracy does not show that errors are fairly distributed.”
+3. “Transparency without intelligibility can become information dumping.”
+4. “An explanation must be useful to a particular stakeholder for a particular purpose.”
+5. “Removing a protected attribute does not remove discrimination when proxy variables remain.”
+6. “Automation can replace tacit human goals with explicit datafied targets.”
+7. “Accountability requires answerability, prevention, correction and redress.”
+8. “The Golden Mean is the context-appropriate response, not the arithmetic middle.”
+9. “Meaningful human oversight requires expertise, time, information and authority to reject the model.”
+10. “A system should be used as support rather than an unreviewed substitute for professional and moral judgement.”
+
+17.3 30-second theory selector
+
+Question mentions:
+- total welfare, cost-benefit, likely outcomes → Utilitarianism
+- promise, right, rule, consent, dignity → Deontology
+- honesty, courage, humility, good professional → Virtue Ethics
+- vulnerability, relationship, dependence, attentiveness → Care Ethics
+- same treatment vs different need → Equity
+- unavailable reasons / appeal → Explainability and contestability
+- no responsible actor → Accountability gap
+- historic patterns → Data-driven bias
+- postcode or school as race/class signal → Proxy
+- rapid population-wide harm → Scale
+- output changes future input → Feedback loop
+- hard-to-exit privacy setting → Design friction
+
+======================================================================
+
+U = consequences and maximum net utility
+D = duties, rules, rights and dignity
+V = character, virtues, mean and phronesis
+Care = relationships, vulnerability and responsiveness
+
+Bentham = quantity of pleasure
+Mill = higher and lower pleasures
+Ross = seven prima facie duties
+Kant = Universal Law + Humanity
+Aristotle = eudaimonia + golden mean + phronesis
+Vallor = technomoral virtues + AI Mirror
+Gilligan/Tronto = Care Ethics
+
+Privacy = control/protection of personal data
+Transparency = what is happening
+Explainability = why this decision
+Contestability = challenge it
+Accountability = answer, repair and prevent
+Trustworthiness = deserves trust
+Accessibility = can be used effectively
+Equity = address unequal barriers
+Fairness = contested normative choice
+
+Opacity sources:
+secrecy / illiteracy / ML characteristics
+
+Transparency levels:
+functional / structural / implementation
+
+Accountability barriers:
+many hands / bugs / computer scapegoat / ownership without liability
+
+Bias sources:
+data / labels / features / proxies / model / deployment / feedback
+
+GDPR:
+lawfulness-fairness-transparency
+purpose limitation
+data minimisation
+accuracy
+storage limitation
+integrity-confidentiality
+accountability
+
+Governance Cascade:
+Commonwealth
+→ professions/jurisdictions
+→ organisations
+→ wards/clinicians
+
+GenAI:
+privacy / hallucination / sycophancy / anchoring
+over-reliance / critical-thinking erosion
+social loss / productivity ratchet / cultural values
+
+Most useful exam sentence:
+“High aggregate accuracy does not show that errors are fairly distributed, that the decision is explainable, or that affected people can contest it.”
+
+
+======================================================================
+18. MATERIAL COVERAGE CHECK
+======================================================================
+
+This final version integrates:
+- Lecture 1 PPT: History of AI
+- Lecture 2 PPT: AI Ethics and Principles
+- Lecture 3 PPT: Utilitarianism
+- Week 4 PPT: Deontology
+- Week 5 PPT: Virtue Ethics and Care
+- Week 6 PPT: AI Ethics and Creative Economies
+- Week 7 PPT: Mechanisms of Harm and Accountability
+- Week 8 PPT: Transparency, Explainability and Trust
+- Week 9 PPT: Accessibility, Equity and Algorithmic Bias
+- Week 10 PPT: Data Governance
+- Full available lecture transcripts
+- Week 11 healthcare, ethical software engineering and sustainability guest lectures
+- Week 12 Generative AI lecture
+- Previously supplied sample exam questions and answer format
+
+Final revision order:
+1. Sections 13A, 14, 15, 16 and 17 for rapid exam preparation.
+2. Sections 3–11 for definitions and scenario applications.
+3. Sections 2 and 12 for history, contemporary issues and broader context.
